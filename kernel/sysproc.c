@@ -112,6 +112,7 @@ sys_uptime(void)
   return xticks;
 }
 
+//trace system calls
 uint64
 sys_systrace(void)
 {
@@ -122,6 +123,7 @@ sys_systrace(void)
   return 0;
 }
 
+// return memory statistics
 uint64
 sys_memstat(void)
 {

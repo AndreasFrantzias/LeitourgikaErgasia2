@@ -167,6 +167,7 @@ freeproc(struct proc *p)
   p->chan = 0;
   p->killed = 0;
   p->xstate = 0;
+  //set tracemask to 0 when freeing the process
   p->tracemask = 0;
   p->state = UNUSED;
 }

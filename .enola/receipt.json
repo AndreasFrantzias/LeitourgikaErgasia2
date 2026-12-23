@@ -1,0 +1,104 @@
+{
+  "snapshot_id": "sha256:44ceadc87915cb2070571a8dfb44f389a7cd8bc1cf888fadbffef79368db0cb4",
+  "format_version": 1,
+  "enola_version": "0.4.21",
+  "extractor_version": "v270",
+  "generated_at": "2026-12-23T13:45:29Z",
+  "duration": "349.423206ms",
+  "repo_path": "/home/frant/Leitourgika2",
+  "git": {
+    "ref": "main",
+    "commit": "bbcec9c5f6ee2ece062b6a95439071c0b86be6ad",
+    "dirty": true,
+    "remote": "github.com/andreasfrantzias/leitourgikaergasia3"
+  },
+  "extractors": [
+    "cpp",
+    "mdintent",
+    "python"
+  ],
+  "explainers": [
+    "cycles",
+    "layers",
+    "crossrepo",
+    "coverage",
+    "unused-routes",
+    "domain",
+    "query-loops",
+    "dead-methods",
+    "entry-points",
+    "messaging-coverage",
+    "god-class",
+    "hotspots",
+    "dependency-depth",
+    "exported-surface",
+    "complexity-outliers",
+    "intent",
+    "constraints",
+    "vendored-candidates",
+    "import-closure",
+    "package-metrics",
+    "dead-code",
+    "performance"
+  ],
+  "renderers": [
+    "llm_context"
+  ],
+  "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
+  "ignore_glob_hash": "sha256:7523cc6397a498e151125a682d28fbf6df20c6f51f6dfaf18fd8f5239a20d2d8",
+  "output_hashes": {
+    "facts.jsonl": "sha256:676d619c38c10747c583b85cc95f5294e7db9a0d12e9d25c12dd36a7038743f2",
+    "insights.json": "sha256:d8cffe011442cb611d02247e81541a9df11d9fd4d69d2539cf96a2ab4eddfdb2",
+    "llm_context.md": "sha256:575ad4b952c399fe18377e0b9374913ae500a0b94c933072b073254311bea9c9"
+  },
+  "fact_count": 1141,
+  "insight_count": 151,
+  "quality": {
+    "files_seen": 290,
+    "files_parsed": 76,
+    "files_skipped": 0,
+    "dirs_skipped": 1,
+    "skipped_sample": [
+      ".git/ (glob: **/.git/**)"
+    ],
+    "parse_errors": 0,
+    "heuristic_insights": 151,
+    "coverage": {
+      "services_total": 0,
+      "coverage_gaps": 0,
+      "unresolved_edges": 0,
+      "extractors_reporting": 1
+    },
+    "census": {
+      "files_walked": 290,
+      "parsed": 76,
+      "excluded_by_ignore": 0,
+      "excluded_by_kind": 208,
+      "excluded_kinds": {
+        "(no extension)": 29,
+        ".asm": 25,
+        ".clang-format": 1,
+        ".d": 53,
+        ".editorconfig": 1,
+        ".el": 1,
+        ".gitignore": 1,
+        ".img": 1,
+        ".ld": 2,
+        ".o": 57,
+        ".out": 5,
+        ".pl": 1,
+        ".s": 5,
+        ".sym": 24,
+        ".tmpl-riscv": 1,
+        ".yml": 1
+      },
+      "skipped_with_cause": 6,
+      "top_skip_causes": [
+        {
+          "cause": "claimed by cpp, no facts emitted",
+          "count": 6
+        }
+      ]
+    }
+  }
+}
