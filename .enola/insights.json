@@ -783,7 +783,7 @@
     "title": "High fan-in symbol: kernel.bread (17 dependents)",
     "source": "god-class",
     "description": "\"kernel.bread\" is depended upon by 17 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.6474563452447116,
+    "confidence": 0.6478700001890959,
     "evidence": [
       {
         "file": "kernel/bio.c",
@@ -843,7 +843,7 @@
     "title": "High fan-in symbol: kernel.brelse (17 dependents)",
     "source": "god-class",
     "description": "\"kernel.brelse\" is depended upon by 17 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.6474563452447116,
+    "confidence": 0.6478700001890959,
     "evidence": [
       {
         "file": "kernel/bio.c",
@@ -903,7 +903,7 @@
     "title": "High fan-in symbol: user.pipe (15 dependents)",
     "source": "god-class",
     "description": "\"user.pipe\" is depended upon by 15 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5712850105100397,
+    "confidence": 0.5716500001668493,
     "evidence": [
       {
         "file": "user/user.h",
@@ -963,7 +963,7 @@
     "title": "High fan-in symbol: user.waitstatus (15 dependents)",
     "source": "god-class",
     "description": "\"user.waitstatus\" is depended upon by 15 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5712850105100397,
+    "confidence": 0.5716500001668493,
     "evidence": [
       {
         "file": "user/testlib.c",
@@ -1023,7 +1023,7 @@
     "title": "High fan-in symbol: user.mkdir (14 dependents)",
     "source": "god-class",
     "description": "\"user.mkdir\" is depended upon by 14 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5331993431427037,
+    "confidence": 0.533540000155726,
     "evidence": [
       {
         "file": "user/user.h",
@@ -2630,6 +2630,29 @@
     ]
   },
   {
+    "title": "Dead code candidate: function kernel.krefinc",
+    "source": "dead-code",
+    "description": "function \"kernel.krefinc\" is isolated — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "kernel/kalloc.c",
+        "symbol": "kernel.krefinc",
+        "detail": "function · isolated · kernel/kalloc.c:110",
+        "line": 110,
+        "fact_id": "506d6ae107462327f166244d42af119a"
+      },
+      {
+        "symbol": "kernel.krefinc",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "506d6ae107462327f166244d42af119a"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
     "title": "Dead code candidate: function kernel.memcmp",
     "source": "dead-code",
     "description": "function \"kernel.memcmp\" is isolated — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
@@ -3504,32 +3527,9 @@
     ]
   },
   {
-    "title": "Dead code candidate: struct kernel.log",
+    "title": "Additional dead-code candidates: 73 more (see find_orphans)",
     "source": "dead-code",
-    "description": "struct \"kernel.log\" is isolated — nothing in the snapshot graph references it (medium confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
-    "confidence": 0.6,
-    "evidence": [
-      {
-        "file": "kernel/log.c",
-        "symbol": "kernel.log",
-        "detail": "struct · isolated · kernel/log.c:40",
-        "line": 40,
-        "fact_id": "cc8ca60051b37a30c7260e11b33401c4"
-      },
-      {
-        "symbol": "kernel.log",
-        "detail": "exported — may be used outside this snapshot; verify before removal",
-        "fact_id": "cc8ca60051b37a30c7260e11b33401c4"
-      }
-    ],
-    "suggested_actions": [
-      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
-    ]
-  },
-  {
-    "title": "Additional dead-code candidates: 72 more (see find_orphans)",
-    "source": "dead-code",
-    "description": "14 further high/medium-confidence orphan(s) were omitted from individual insights and 58 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
+    "description": "15 further high/medium-confidence orphan(s) were omitted from individual insights and 58 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
     "confidence": 0.4,
     "evidence": null,
     "suggested_actions": [

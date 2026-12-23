@@ -12,7 +12,7 @@
 void freerange(void *pa_start, void *pa_end);
 
 extern char end[]; // first address after kernel.
-                   // defined by kernel.ld.
+// defined by kernel.ld.
 
 struct run {
   struct run *next;
@@ -23,10 +23,20 @@ struct {
   struct run *freelist;
 } kmem;
 
+struct {
+  struct spinlock lock;
+  //one counter for each physical page
+  int count[(PHYSTOP - KERNBASE) / PGSIZE]; 
+} kref;
+
+//each physical page is reference counted
+#define PA2IDX(pa) (((uint64)(pa) - KERNBASE) / PGSIZE)
+
 void
 kinit()
 {
   initlock(&kmem.lock, "kmem");
+  initlock(&kref.lock, "kref");
   freerange(end, (void *)PHYSTOP);
 }
 
@@ -36,7 +46,9 @@ freerange(void *pa_start, void *pa_end)
   char *p;
   p = (char *)PGROUNDUP((uint64)pa_start);
   for (; p + PGSIZE <= (char *)pa_end; p += PGSIZE)
-    kfree(p);
+  //initialize reference count to 1
+  kref.count[PA2IDX(p)] = 1; 
+  kfree(p);
 }
 
 // Free the page of physical memory pointed at by pa,
@@ -47,15 +59,28 @@ void
 kfree(void *pa)
 {
   struct run *r;
-
+  
   if (((uint64)pa % PGSIZE) != 0 || (char *)pa < end || (uint64)pa >= PHYSTOP)
-    panic("kfree");
-
+  panic("kfree");
+  
+  //decrement the reference count for the page
+  acquire(&kref.lock);
+  if (kref.count[PA2IDX(pa)] <= 0){
+    panic("kfree: freeing a page with non-zero reference count");
+  }
+  kref.count[PA2IDX(pa)]--;
+  kref.count[PA2IDX(pa)] = 0;
+  release(&kref.lock);
+  
+  // Page is still in use, do not free it
+  if (kref.count[PA2IDX(pa)] > 0) {
+    return; 
+  }
   // Fill with junk to catch dangling refs.
   memset(pa, 1, PGSIZE);
-
+  
   r = (struct run *)pa;
-
+  
   acquire(&kmem.lock);
   r->next = kmem.freelist;
   kmem.freelist = r;
@@ -77,7 +102,12 @@ kalloc(void)
   release(&kmem.lock);
 
   if (r)
-    memset((char *)r, 5, PGSIZE); // fill with junk
+   acquire(&kref.lock);
+   //initialize reference count to 1
+   kref.count[PA2IDX(r)] = 1; 
+   release(&kref.lock);
+
+   memset((char *)r, 5, PGSIZE); // fill with junk
   return (void *)r;
 }
 
@@ -93,4 +123,21 @@ kfreepages(void)
     n++;
   release(&kmem.lock);
   return n;
+}
+
+uint64
+krefinc(pagetable_t pagetable)
+{
+  // Increment the reference count of the page table.
+  // This is used when sharing page tables between processes.
+  // The actual implementation would depend on how reference counts are stored.
+  // For example, if you have a separate array or structure to keep track of reference counts,
+  // you would increment the count for the given pagetable here.
+  uint64 pa;
+  acquire(&kref.lock);
+  pa = (uint64)pagetable;
+  kref.count[PA2IDX(pa)]++;
+  release(&kref.lock);
+  
+  return pa;
 }

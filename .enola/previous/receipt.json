@@ -1,14 +1,14 @@
 {
-  "snapshot_id": "sha256:44ceadc87915cb2070571a8dfb44f389a7cd8bc1cf888fadbffef79368db0cb4",
+  "snapshot_id": "sha256:84ed1b952421ab8f28f0578f2d6c8395e3878717b9bcdecea6dba1358481a5d0",
   "format_version": 1,
   "enola_version": "0.4.21",
   "extractor_version": "v270",
-  "generated_at": "2026-12-23T13:45:29Z",
-  "duration": "349.423206ms",
+  "generated_at": "2026-12-23T14:44:19Z",
+  "duration": "383.358079ms",
   "repo_path": "/home/frant/Leitourgika2",
   "git": {
     "ref": "main",
-    "commit": "bbcec9c5f6ee2ece062b6a95439071c0b86be6ad",
+    "commit": "92f5389cef752df5abef4e861f6a159341a44a64",
     "dirty": true,
     "remote": "github.com/andreasfrantzias/leitourgikaergasia3"
   },
@@ -47,11 +47,11 @@
   "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
   "ignore_glob_hash": "sha256:7523cc6397a498e151125a682d28fbf6df20c6f51f6dfaf18fd8f5239a20d2d8",
   "output_hashes": {
-    "facts.jsonl": "sha256:676d619c38c10747c583b85cc95f5294e7db9a0d12e9d25c12dd36a7038743f2",
-    "insights.json": "sha256:d8cffe011442cb611d02247e81541a9df11d9fd4d69d2539cf96a2ab4eddfdb2",
-    "llm_context.md": "sha256:575ad4b952c399fe18377e0b9374913ae500a0b94c933072b073254311bea9c9"
+    "facts.jsonl": "sha256:de8f7b31ee6eea872b58e01223e215bdb2746d360995c25d2db81ad340a5197c",
+    "insights.json": "sha256:df1b5c7a54b1e302c578d4b025a93f6d415bf8c1f30c0c953994c9ddef16e79e",
+    "llm_context.md": "sha256:69b2cced87972deec3328b7014087991e4fdcc4830819e96a2f7248f548b1fe8"
   },
-  "fact_count": 1141,
+  "fact_count": 1147,
   "insight_count": 151,
   "quality": {
     "files_seen": 290,

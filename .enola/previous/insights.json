@@ -540,15 +540,15 @@
     ]
   },
   {
-    "title": "High fan-in symbol: kernel.myproc (36 dependents)",
+    "title": "High fan-in symbol: kernel.myproc (37 dependents)",
     "source": "god-class",
-    "description": "\"kernel.myproc\" is depended upon by 36 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
+    "description": "\"kernel.myproc\" is depended upon by 37 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
     "confidence": 0.95,
     "evidence": [
       {
         "file": "kernel/proc.c",
         "symbol": "kernel.myproc",
-        "detail": "36 symbols depend on this",
+        "detail": "37 symbols depend on this",
         "line": 82,
         "fact_id": "3ff2efd4983ca5b0387ce49975e7767c"
       },
@@ -783,7 +783,7 @@
     "title": "High fan-in symbol: kernel.bread (17 dependents)",
     "source": "god-class",
     "description": "\"kernel.bread\" is depended upon by 17 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.6469933371121938,
+    "confidence": 0.6478700001890959,
     "evidence": [
       {
         "file": "kernel/bio.c",
@@ -843,7 +843,7 @@
     "title": "High fan-in symbol: kernel.brelse (17 dependents)",
     "source": "god-class",
     "description": "\"kernel.brelse\" is depended upon by 17 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.6469933371121938,
+    "confidence": 0.6478700001890959,
     "evidence": [
       {
         "file": "kernel/bio.c",
@@ -903,7 +903,7 @@
     "title": "High fan-in symbol: user.pipe (15 dependents)",
     "source": "god-class",
     "description": "\"user.pipe\" is depended upon by 15 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5708764739225239,
+    "confidence": 0.5716500001668493,
     "evidence": [
       {
         "file": "user/user.h",
@@ -963,7 +963,7 @@
     "title": "High fan-in symbol: user.waitstatus (15 dependents)",
     "source": "god-class",
     "description": "\"user.waitstatus\" is depended upon by 15 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5708764739225239,
+    "confidence": 0.5716500001668493,
     "evidence": [
       {
         "file": "user/testlib.c",
@@ -1023,7 +1023,7 @@
     "title": "High fan-in symbol: user.mkdir (14 dependents)",
     "source": "god-class",
     "description": "\"user.mkdir\" is depended upon by 14 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.532818042327689,
+    "confidence": 0.533540000155726,
     "evidence": [
       {
         "file": "user/user.h",
@@ -1218,15 +1218,15 @@
     ]
   },
   {
-    "title": "Call-graph hotspot: kernel.myproc (fan-in 36, fan-out 4)",
+    "title": "Call-graph hotspot: kernel.myproc (fan-in 37, fan-out 4)",
     "source": "hotspots",
-    "description": "\"kernel.myproc\" is a pinch point: 36 symbols call into it and it calls out to 4 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
+    "description": "\"kernel.myproc\" is a pinch point: 37 symbols call into it and it calls out to 4 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
     "confidence": 0.7,
     "evidence": [
       {
         "file": "kernel/proc.c",
         "symbol": "kernel.myproc",
-        "detail": "fan-in 36 × fan-out 4 = score 144",
+        "detail": "fan-in 37 × fan-out 4 = score 148",
         "line": 82,
         "fact_id": "3ff2efd4983ca5b0387ce49975e7767c"
       },
@@ -1274,6 +1274,76 @@
         "symbol": "kernel.push_off",
         "detail": "called by kernel.myproc",
         "fact_id": "8e79c3963c22793539eb446239450479"
+      }
+    ],
+    "suggested_actions": [
+      "Add focused tests around this chokepoint before refactoring",
+      "Consider decomposing it so call paths don't all funnel through one symbol",
+      "Verify it isn't doing orchestration that belongs in callers"
+    ]
+  },
+  {
+    "title": "Call-graph hotspot: kernel.printk (fan-in 13, fan-out 9)",
+    "source": "hotspots",
+    "description": "\"kernel.printk\" is a pinch point: 13 symbols call into it and it calls out to 9 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "file": "kernel/printk.c",
+        "symbol": "kernel.printk",
+        "detail": "fan-in 13 × fan-out 9 = score 117",
+        "line": 63,
+        "fact_id": "d352c5a7ef87042ba3801cf48ab98eed"
+      },
+      {
+        "symbol": "kernel.balloc",
+        "detail": "calls into kernel.printk",
+        "fact_id": "919f98cd64f743947c649359e228c54e"
+      },
+      {
+        "symbol": "kernel.devintr",
+        "detail": "calls into kernel.printk",
+        "fact_id": "512df36421d60e4023522ef7bdb83701"
+      },
+      {
+        "symbol": "kernel.ialloc",
+        "detail": "calls into kernel.printk",
+        "fact_id": "00a49219b10af0198db35706aeca83ff"
+      },
+      {
+        "symbol": "kernel.install_trans",
+        "detail": "calls into kernel.printk",
+        "fact_id": "36a26a7912321b4e4750b0a495af27b8"
+      },
+      {
+        "symbol": "kernel.ireclaim",
+        "detail": "calls into kernel.printk",
+        "fact_id": "f77640e68e550683266126dc408c3dea"
+      },
+      {
+        "symbol": "kernel",
+        "detail": "called by kernel.printk",
+        "fact_id": "33d06096c2d4cc93fceed2e438569a3e"
+      },
+      {
+        "symbol": "kernel.acquire",
+        "detail": "called by kernel.printk",
+        "fact_id": "5af876a31048293c8283a7fd3e7c33ff"
+      },
+      {
+        "symbol": "kernel.consputc",
+        "detail": "called by kernel.printk",
+        "fact_id": "11eeba581e26538f3e1b5d24a2a7cad2"
+      },
+      {
+        "symbol": "kernel.printint",
+        "detail": "called by kernel.printk",
+        "fact_id": "40c2bfe713adc489b1e61b29b15849a7"
+      },
+      {
+        "symbol": "kernel.printptr",
+        "detail": "called by kernel.printk",
+        "fact_id": "e4bd1550283ba6d945eb91ca8579b961"
       }
     ],
     "suggested_actions": [
@@ -1344,76 +1414,6 @@
         "symbol": "kernel.release",
         "detail": "called by kernel.brelse",
         "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
-      }
-    ],
-    "suggested_actions": [
-      "Add focused tests around this chokepoint before refactoring",
-      "Consider decomposing it so call paths don't all funnel through one symbol",
-      "Verify it isn't doing orchestration that belongs in callers"
-    ]
-  },
-  {
-    "title": "Call-graph hotspot: kernel.printk (fan-in 11, fan-out 9)",
-    "source": "hotspots",
-    "description": "\"kernel.printk\" is a pinch point: 11 symbols call into it and it calls out to 9 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
-    "confidence": 0.7,
-    "evidence": [
-      {
-        "file": "kernel/printk.c",
-        "symbol": "kernel.printk",
-        "detail": "fan-in 11 × fan-out 9 = score 99",
-        "line": 63,
-        "fact_id": "d352c5a7ef87042ba3801cf48ab98eed"
-      },
-      {
-        "symbol": "kernel.balloc",
-        "detail": "calls into kernel.printk",
-        "fact_id": "919f98cd64f743947c649359e228c54e"
-      },
-      {
-        "symbol": "kernel.devintr",
-        "detail": "calls into kernel.printk",
-        "fact_id": "512df36421d60e4023522ef7bdb83701"
-      },
-      {
-        "symbol": "kernel.ialloc",
-        "detail": "calls into kernel.printk",
-        "fact_id": "00a49219b10af0198db35706aeca83ff"
-      },
-      {
-        "symbol": "kernel.install_trans",
-        "detail": "calls into kernel.printk",
-        "fact_id": "36a26a7912321b4e4750b0a495af27b8"
-      },
-      {
-        "symbol": "kernel.ireclaim",
-        "detail": "calls into kernel.printk",
-        "fact_id": "f77640e68e550683266126dc408c3dea"
-      },
-      {
-        "symbol": "kernel",
-        "detail": "called by kernel.printk",
-        "fact_id": "33d06096c2d4cc93fceed2e438569a3e"
-      },
-      {
-        "symbol": "kernel.acquire",
-        "detail": "called by kernel.printk",
-        "fact_id": "5af876a31048293c8283a7fd3e7c33ff"
-      },
-      {
-        "symbol": "kernel.consputc",
-        "detail": "called by kernel.printk",
-        "fact_id": "11eeba581e26538f3e1b5d24a2a7cad2"
-      },
-      {
-        "symbol": "kernel.printint",
-        "detail": "called by kernel.printk",
-        "fact_id": "40c2bfe713adc489b1e61b29b15849a7"
-      },
-      {
-        "symbol": "kernel.printptr",
-        "detail": "called by kernel.printk",
-        "fact_id": "e4bd1550283ba6d945eb91ca8579b961"
       }
     ],
     "suggested_actions": [
@@ -2630,6 +2630,29 @@
     ]
   },
   {
+    "title": "Dead code candidate: function kernel.krefinc",
+    "source": "dead-code",
+    "description": "function \"kernel.krefinc\" is isolated — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "kernel/kalloc.c",
+        "symbol": "kernel.krefinc",
+        "detail": "function · isolated · kernel/kalloc.c:98",
+        "line": 98,
+        "fact_id": "506d6ae107462327f166244d42af119a"
+      },
+      {
+        "symbol": "kernel.krefinc",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "506d6ae107462327f166244d42af119a"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
     "title": "Dead code candidate: function kernel.memcmp",
     "source": "dead-code",
     "description": "function \"kernel.memcmp\" is isolated — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
@@ -3504,32 +3527,9 @@
     ]
   },
   {
-    "title": "Dead code candidate: struct kernel.log",
+    "title": "Additional dead-code candidates: 73 more (see find_orphans)",
     "source": "dead-code",
-    "description": "struct \"kernel.log\" is isolated — nothing in the snapshot graph references it (medium confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
-    "confidence": 0.6,
-    "evidence": [
-      {
-        "file": "kernel/log.c",
-        "symbol": "kernel.log",
-        "detail": "struct · isolated · kernel/log.c:40",
-        "line": 40,
-        "fact_id": "cc8ca60051b37a30c7260e11b33401c4"
-      },
-      {
-        "symbol": "kernel.log",
-        "detail": "exported — may be used outside this snapshot; verify before removal",
-        "fact_id": "cc8ca60051b37a30c7260e11b33401c4"
-      }
-    ],
-    "suggested_actions": [
-      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
-    ]
-  },
-  {
-    "title": "Additional dead-code candidates: 72 more (see find_orphans)",
-    "source": "dead-code",
-    "description": "14 further high/medium-confidence orphan(s) were omitted from individual insights and 58 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
+    "description": "15 further high/medium-confidence orphan(s) were omitted from individual insights and 58 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
     "confidence": 0.4,
     "evidence": null,
     "suggested_actions": [
@@ -4591,6 +4591,44 @@
     ]
   },
   {
+    "title": "Performance risk (recursion, O(?) — recursive (with loop)): kernel.pgdumpwalk",
+    "source": "performance",
+    "description": "Recurses and loops in the same body — confirm each level consumes a disjoint subset of the input (a tree / divide-and-conquer traversal) rather than re-scanning the whole input; verify a base case and stack-depth limits. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "file": "kernel/vm.c",
+        "symbol": "kernel.pgdumpwalk",
+        "detail": "Recurses and loops in the same body — confirm each level consumes a disjoint subset of the input (a tree / divide-and-conquer traversal) rather than re-scanning the whole input; verify a base case and stack-depth limits.",
+        "line": 496,
+        "fact_id": "a94281f1cb24bc7fffe41be0bb7a8e93"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (recursion, O(?) — recursive (with loop)): kernel.residentwalk",
+    "source": "performance",
+    "description": "Recurses and loops in the same body — confirm each level consumes a disjoint subset of the input (a tree / divide-and-conquer traversal) rather than re-scanning the whole input; verify a base case and stack-depth limits. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "file": "kernel/vm.c",
+        "symbol": "kernel.residentwalk",
+        "detail": "Recurses and loops in the same body — confirm each level consumes a disjoint subset of the input (a tree / divide-and-conquer traversal) rather than re-scanning the whole input; verify a base case and stack-depth limits.",
+        "line": 523,
+        "fact_id": "9bf19bc094c215fe4cd0c15a639bf710"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
     "title": "Performance risk (recursion, O(?) — recursive): user.matchhere",
     "source": "performance",
     "description": "Directly recursive (calls itself); depth is bounded by input shape — verify a base case and stack-depth limits. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
@@ -4734,62 +4772,9 @@
     ]
   },
   {
-    "title": "Performance risk (compounded, O(n²)): kernel.allocproc",
+    "title": "Additional performance risks: 20 more (see analyze_performance)",
     "source": "performance",
-    "description": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²). Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
-    "confidence": 0.55,
-    "evidence": [
-      {
-        "file": "kernel/proc.c",
-        "symbol": "kernel.allocproc",
-        "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²).",
-        "line": 109,
-        "fact_id": "87dc667ba3af38b6ed156e654f323054"
-      },
-      {
-        "symbol": "kernel.allocproc",
-        "detail": "kernel.acquire (loop_depth=1)",
-        "fact_id": "87dc667ba3af38b6ed156e654f323054"
-      }
-    ],
-    "suggested_actions": [
-      "Confirm the hot path with a profiler or benchmark before optimizing",
-      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
-    ]
-  },
-  {
-    "title": "Performance risk (compounded, O(n²)): kernel.dirlink",
-    "source": "performance",
-    "description": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²). Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
-    "confidence": 0.55,
-    "evidence": [
-      {
-        "file": "kernel/fs.c",
-        "symbol": "kernel.dirlink",
-        "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²).",
-        "line": 619,
-        "fact_id": "d54058ae4babf3e661a7cf36bca8ae85"
-      },
-      {
-        "symbol": "kernel.dirlink",
-        "detail": "kernel.readi (loop_depth=1)",
-        "fact_id": "d54058ae4babf3e661a7cf36bca8ae85"
-      },
-      {
-        "symbol": "kernel.dirlink",
-        "detail": "kernel.panic (loop_depth=1)",
-        "fact_id": "d54058ae4babf3e661a7cf36bca8ae85"
-      }
-    ],
-    "suggested_actions": [
-      "Confirm the hot path with a profiler or benchmark before optimizing",
-      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
-    ]
-  },
-  {
-    "title": "Additional performance risks: 18 more (see analyze_performance)",
-    "source": "performance",
-    "description": "18 further findings at medium severity or above are not listed individually. They are ranked below those above, not dismissed: call analyze_performance for the full set, with min_severity and package/repo filters.",
+    "description": "20 further findings at medium severity or above are not listed individually. They are ranked below those above, not dismissed: call analyze_performance for the full set, with min_severity and package/repo filters.",
     "confidence": 0.5,
     "evidence": null,
     "suggested_actions": [

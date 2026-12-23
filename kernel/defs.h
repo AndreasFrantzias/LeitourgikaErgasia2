@@ -61,6 +61,8 @@ void*           kalloc(void);
 void            kfree(void *);
 uint64          kfreepages(void);
 void            kinit(void);
+//exercise 2.3
+void            krefinc(uint64);
 
 // log.c
 void            initlog(int, struct superblock*);
