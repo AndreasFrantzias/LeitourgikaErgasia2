@@ -489,3 +489,60 @@ ismapped(pagetable_t pagetable, uint64 va)
   }
   return 0;
 }
+
+// Print the valid PTEs of one page table, then of the tables below it.
+// level is the Sv39 level of this table (2 = root, 0 = last level),
+// base is the first virtual address the table covers.
+static void
+pgdumpwalk(pagetable_t pagetable, int level, uint64 base)
+{
+  for (int i = 0; i < 512; i++) {
+    pte_t pte = pagetable[i];
+    if ((pte & PTE_V) == 0)
+      continue;
+    uint64 va = base + ((uint64)i << PXSHIFT(level));
+    for (int d = level; d <= 2; d++)
+      printk("| ");
+    printk("va 0x%lx pte %p pa %p\n", va, (void *)pte, (void *)PTE2PA(pte));
+    // A valid PTE without R, W or X points to a lower-level table.
+    if (level > 0 && (pte & (PTE_R | PTE_W | PTE_X)) == 0)
+      pgdumpwalk((pagetable_t)PTE2PA(pte), level - 1, va);
+  }
+}
+
+// Print a page table in the format of the pgdump() system call.
+void
+pgdump(pagetable_t pagetable)
+{
+  printk("pgdump %p\n", pagetable);
+  pgdumpwalk(pagetable, 2, 0);
+}
+
+// Count the last-level PTEs with PTE_V and PTE_U for virtual addresses
+// below TRAPFRAME in the table at the given level that starts at base.
+static uint64
+residentwalk(pagetable_t pagetable, int level, uint64 base)
+{
+  uint64 n = 0;
+
+  for (int i = 0; i < 512; i++) {
+    pte_t pte = pagetable[i];
+    uint64 va = base + ((uint64)i << PXSHIFT(level));
+    if (va >= TRAPFRAME)
+      break;
+    if ((pte & PTE_V) == 0)
+      continue;
+    if (level > 0)
+      n += residentwalk((pagetable_t)PTE2PA(pte), level - 1, va);
+    else if (pte & PTE_U)
+      n++;
+  }
+  return n;
+}
+
+// Number of user pages actually mapped in a user page table.
+uint64
+uvmresident(pagetable_t pagetable)
+{
+  return residentwalk(pagetable, 2, 0);
+}

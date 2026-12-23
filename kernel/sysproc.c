@@ -135,8 +135,15 @@ sys_memstat(void)
   st.freemem = kfreepages();
   st.nproc = nprocs();
   st.size = PGROUNDUP(p->sz) / PGSIZE;
-  st.resident = 0; // filled in by the page tables exercise
+  st.resident = uvmresident(p->pagetable);
   if (copyout(p->pagetable, p->sz, addr, (char *)&st, sizeof(st)) < 0)
     return -1;
+  return 0;
+}
+
+uint64
+sys_pgdump(void)
+{
+  pgdump(myproc()->pagetable);
   return 0;
 }

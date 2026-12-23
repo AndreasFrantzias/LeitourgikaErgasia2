@@ -1772,7 +1772,7 @@
         "file": "kernel/proc.c",
         "symbol": "kernel.sleep",
         "detail": "fan-in 10 × fan-out 5 = score 50",
-        "line": 565,
+        "line": 566,
         "fact_id": "ffdb4656a115139fd0ab25186ed7597a"
       },
       {
@@ -1842,7 +1842,7 @@
         "file": "kernel/proc.c",
         "symbol": "kernel.sleep_prepare",
         "detail": "fan-in 10 × fan-out 5 = score 50",
-        "line": 550,
+        "line": 551,
         "fact_id": "76fbbb92fe6e4085ae0766fe3d4b228d"
       },
       {
@@ -3052,8 +3052,8 @@
       {
         "file": "kernel/proc.c",
         "symbol": "kernel.forkret",
-        "detail": "function · unreferenced · kernel/proc.c:516",
-        "line": 516,
+        "detail": "function · unreferenced · kernel/proc.c:517",
+        "line": 517,
         "fact_id": "b460b07dd4616644b2dbb355313470ff"
       },
       {
@@ -3927,7 +3927,7 @@
         "file": "kernel/proc.c",
         "symbol": "kernel.procdump",
         "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n³).",
-        "line": 680,
+        "line": 681,
         "fact_id": "afa4072286803cd3787d84036917782b"
       },
       {
@@ -3951,7 +3951,7 @@
         "file": "kernel/proc.c",
         "symbol": "kernel.reparent",
         "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n³).",
-        "line": 313,
+        "line": 314,
         "fact_id": "ad1ae85e238c24754d0ad2d456be5472"
       },
       {
