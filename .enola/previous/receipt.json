@@ -1,10 +1,10 @@
 {
-  "snapshot_id": "sha256:84ed1b952421ab8f28f0578f2d6c8395e3878717b9bcdecea6dba1358481a5d0",
+  "snapshot_id": "sha256:bdd11cd79e8f111de0c552c13ce3648c4d39c25fc78001b9b77d09a47feb6cf3",
   "format_version": 1,
   "enola_version": "0.4.21",
   "extractor_version": "v270",
-  "generated_at": "2026-12-23T14:44:19Z",
-  "duration": "383.358079ms",
+  "generated_at": "2026-12-23T14:53:57Z",
+  "duration": "318.272181ms",
   "repo_path": "/home/frant/Leitourgika2",
   "git": {
     "ref": "main",
@@ -47,9 +47,9 @@
   "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
   "ignore_glob_hash": "sha256:7523cc6397a498e151125a682d28fbf6df20c6f51f6dfaf18fd8f5239a20d2d8",
   "output_hashes": {
-    "facts.jsonl": "sha256:de8f7b31ee6eea872b58e01223e215bdb2746d360995c25d2db81ad340a5197c",
-    "insights.json": "sha256:df1b5c7a54b1e302c578d4b025a93f6d415bf8c1f30c0c953994c9ddef16e79e",
-    "llm_context.md": "sha256:69b2cced87972deec3328b7014087991e4fdcc4830819e96a2f7248f548b1fe8"
+    "facts.jsonl": "sha256:de0681cb1c33c5e88cb0b8b31c306aad0342af1ea846422cfc90d70c39333acf",
+    "insights.json": "sha256:158e36023f6ebbcecef00bc4f5b3dcc614de040e60c63dfec44e8037a8178be8",
+    "llm_context.md": "sha256:e14539ab81d6dd6253df5d53fc07c3495c568c77d7fb0dec84bef4f13da295a7"
   },
   "fact_count": 1147,
   "insight_count": 151,

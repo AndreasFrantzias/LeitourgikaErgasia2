@@ -129,15 +129,12 @@ uint64
 krefinc(pagetable_t pagetable)
 {
   // Increment the reference count of the page table.
-  // This is used when sharing page tables between processes.
-  // The actual implementation would depend on how reference counts are stored.
-  // For example, if you have a separate array or structure to keep track of reference counts,
-  // you would increment the count for the given pagetable here.
+  //(used when sharing page tables between processes)
   uint64 pa;
   acquire(&kref.lock);
   pa = (uint64)pagetable;
   kref.count[PA2IDX(pa)]++;
   release(&kref.lock);
-  
+
   return pa;
 }

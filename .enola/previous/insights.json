@@ -2638,8 +2638,8 @@
       {
         "file": "kernel/kalloc.c",
         "symbol": "kernel.krefinc",
-        "detail": "function · isolated · kernel/kalloc.c:98",
-        "line": 98,
+        "detail": "function · isolated · kernel/kalloc.c:110",
+        "line": 110,
         "fact_id": "506d6ae107462327f166244d42af119a"
       },
       {
