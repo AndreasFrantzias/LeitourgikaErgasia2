@@ -38,6 +38,7 @@ uint64
 usertrap(void)
 {
   int which_dev = 0;
+  int r;
 
   if ((r_sstatus() & SSTATUS_SPP) != 0)
     panic("usertrap: not from user mode");
@@ -68,6 +69,9 @@ usertrap(void)
     syscall();
   } else if ((which_dev = devintr()) != 0) {
     // ok
+  }else if (r_scause() == 15 && (r = cowfault(p->pagetable,r_stval())) != 1){
+    if (r < 0)
+     setkilled(p); //out of memory (so kill process)
   } else if ((r_scause() == 15 || r_scause() == 13) &&
              vmfault(p->pagetable, p->sz, r_stval(),
                      (r_scause() == 13) ? 1 : 0) != 0) {

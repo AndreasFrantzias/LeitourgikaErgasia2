@@ -61,8 +61,8 @@ void*           kalloc(void);
 void            kfree(void *);
 uint64          kfreepages(void);
 void            kinit(void);
-//exercise 2.3
-void            krefinc(uint64);
+void            krefinc(uint64); // exercise 3
+int             krefget(uint64); // exercise 3
 
 // log.c
 void            initlog(int, struct superblock*);
@@ -176,6 +176,7 @@ int             ismapped(pagetable_t, uint64);
 uint64          vmfault(pagetable_t, uint64, uint64, int);
 void            pgdump(pagetable_t);
 uint64          uvmresident(pagetable_t);
+int             cowfault(pagetable_t, uint64); //exercise 3
 
 // plic.c
 void            plicinit(void);

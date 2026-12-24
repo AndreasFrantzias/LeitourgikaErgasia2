@@ -48,8 +48,8 @@ freerange(void *pa_start, void *pa_end)
   for (; p + PGSIZE <= (char *)pa_end; p += PGSIZE){
    //initialize reference count to 1
    kref.count[PA2IDX(p)] = 1; 
+   kfree(p);
   }
-  kfree(p);
 }
 
 // Free the page of physical memory pointed at by pa,
@@ -67,25 +67,16 @@ kfree(void *pa)
   //decrement the reference count for the page
   acquire(&kref.lock);
   if (kref.count[PA2IDX(pa)] <= 0){
-    panic("kfree: freeing a page with non-zero reference count");
+    panic("kfree: refcount <= 0");
   }
-  kref.count[PA2IDX(pa)]--;
+  int c = --kref.count[PA2IDX(pa)];
   release(&kref.lock);
   
-  int c;
-  acquire(&kref.lock);
-  c = --kref.count[PA2IDX(pa)];
-  release(&kref.lock);
-
   if (c > 0) {
     // Page is still in use, do not free it
     return; 
   }
   
-  // // Page is still in use, do not free it
-  // if (kref.count[PA2IDX(pa)] > 0) {
-  //   return; 
-  // }
   // Fill with junk to catch dangling refs.
   memset(pa, 1, PGSIZE);
   
@@ -146,4 +137,15 @@ krefinc(uint64 pa)
   release(&kref.lock);
 
   return;
+}
+
+int 
+krefget(uint64 pa)
+{
+  // Return the reference count of the physical page.
+  acquire(&kref.lock);
+  int c = kref.count[PA2IDX(pa)];
+  release(&kref.lock);
+
+  return c;
 }

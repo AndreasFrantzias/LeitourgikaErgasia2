@@ -5,7 +5,7 @@
 | Module | Language | Symbols | Exported |
 |--------|----------|---------|----------|
 | `.` | python | 29 | 28 |
-| `kernel` | c | 497 | 418 |
+| `kernel` | c | 499 | 420 |
 | `mkfs` | c | 15 | 15 |
 | `user` | c | 233 | 228 |
 
@@ -43,4 +43,4 @@ _No specific architecture pattern detected._
 
 ---
 
-*Generated at 2026-12-24T11:58:47Z in 214.492893ms. 1147 facts, 151 insights.*
+*Generated at 2026-12-24T12:46:27Z in 250.631247ms. 1149 facts, 151 insights.*

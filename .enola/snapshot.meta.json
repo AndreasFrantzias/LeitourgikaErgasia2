@@ -1,8 +1,8 @@
 {
   "repo_path": "/home/frant/Leitourgika2",
   "repo_label": "leitourgikaergasia3",
-  "generated_at": "2026-12-24T11:58:47Z",
-  "duration": "214.492893ms",
+  "generated_at": "2026-12-24T12:46:27Z",
+  "duration": "250.631247ms",
   "extractors": [
     "cpp",
     "mdintent",
@@ -37,699 +37,14 @@
   ],
   "file_hashes": [
     {
-      "path": "kernel/exec.c",
-      "hash": "b93ef7e97e7c701474ae5d9d7a5f0399e7fcf430c47c9bca15d49f4102ebaad2",
-      "mod_time": "2026-12-20T16:12:00Z"
+      "path": "kernel/printk.d",
+      "hash": "16e9c45268f2c64afc32ae72a0ba0af38f323e6c8b7788ca8cd60742610ec7eb",
+      "mod_time": "2026-12-24T12:45:10Z"
     },
     {
-      "path": "kernel/fcntl.h",
-      "hash": "c8c2a7fa8a9c432be55dcd4bd6db9429c88c3a95cec6f79a576968b36048e166",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/string.d",
-      "hash": "0cb1a9ce9fc995b441e5ed646bd8da37218cb96789b42eb22001b422fdbb8856",
-      "mod_time": "2026-12-23T13:48:09Z"
-    },
-    {
-      "path": "user/dorphan.d",
-      "hash": "25bc7878e4dbe94a822223541db579be424f23583ed7848f328ad126d904cb74",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/shmtest.asm",
-      "hash": "d1b1d667a4e098232b6539ed14790e814d23fe2c22eafbf0d595f32822440056",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": "user/rm.d",
-      "hash": "9ccf5b1ef332591b9717a51860a783c351d7574f3daa39fabffe49a015d066bf",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "fs.img",
-      "hash": "57919c84c11a86ba4758acc01f94e1925523039c963a4bd4ef8568122102fbe1",
-      "mod_time": "2026-12-23T13:49:43Z"
-    },
-    {
-      "path": "kernel/console.d",
-      "hash": "dbe8363e362b137f809167552c634c506a366308a3c1fb93926dde1fcecf039f",
-      "mod_time": "2026-12-23T14:57:15Z"
-    },
-    {
-      "path": "kernel/sysproc.o",
-      "hash": "94daf701d70e93a547a526725f2c0f322da0996590872cbca9cac9409f6748d2",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/init.sym",
-      "hash": "feb3c350ff3b30629d26aaf531432b8bc00bf3da225e31195e42a9c3bae728f3",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/mkdir.asm",
-      "hash": "08e62bf8a4cfccedd8b4972e4e6971a4c3f8243fb453b993738f50773cce808a",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/cat.d",
-      "hash": "d40c7aed6d4b3dc81a33818a0bed94222fdd98ac413a3cd2c07285adfea2ffa3",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/vmtest.sym",
-      "hash": "fa6d02131afbc5f9fd8f360fe620596e469a21fea524c36b21ece2478e8e71b9",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/zombie.asm",
-      "hash": "7e121e87ea8a4acfb61f4f7d1854a95b9ce3cc9959acf40e89223bd1eab73b03",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "assignment/setup.md",
-      "hash": "6789b6f00d81d7c5ae2501170f3232077173ea75629eaa9607656b0dcb8af9ff",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/_grind",
-      "hash": "856c29e73136404ffeb706167fe28f7222a977e99fe0442087d3299171068959",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/ln.c",
-      "hash": "5d797233c2ae45ce210f2d5e7954084fe84c882b7645fba52bb55c6428d768cc",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/logstress.c",
-      "hash": "86adae4bd36a98232d96b3febf7050b1b60153bf377e1a4e4428fe793fc24a21",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/rm.c",
-      "hash": "fa81e84bc38dffa25cf4387dcf52781b41822fd65077ab6eb3296fefb14fe551",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/usertests.sym",
-      "hash": "aab50daa6fc47bcb5f6da8e70f4cf2102e06df19d826de7d718fab63bb9de958",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/usys.d",
-      "hash": "6e618ddbcd4de7dc556e472dfa309e9d96a0d8bb801220af2925846a4568cca4",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/wc.o",
-      "hash": "2e0783963ee4222a121bfbca908a1c3d3a08a0fc659d921d90821f23c96c0ae2",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "assignment/syscalls.md",
-      "hash": "2d71f538ea7d99d0d8378df9e742253638049625e32e4931be00105be9e5e202",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/printk.c",
-      "hash": "a4e6d431a3f56250b4962025290e662ddd211db56567cbba95957df0c4e3b2e3",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/sysfile.o",
-      "hash": "e0d4aedd5328a4cdef00f2623ff87e4c09fcf98ec40532e4a7dab7fe8d0ad189",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/vm.h",
-      "hash": "ebd5dfc1a2d28cb16a15dea12ac9467bded6ca4bf652f44b580e4c5bef3fb1a3",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/ln.o",
-      "hash": "acc24156881d7b03b0cfa3824d6bbf1973511fb2bcafcca64250bea3b4cf7fc0",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/syscalltest.c",
-      "hash": "88e7b46f9ad2e0710815f4fc96e3745606a0cf078db77c942bdb7f0b229dc004",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/printk.o",
-      "hash": "7fed6edc9852ee5e6aa94942dd682451df06ff10b66684d23c3c96faec9508c5",
-      "mod_time": "2026-12-23T14:57:15Z"
-    },
-    {
-      "path": "kernel/string.c",
-      "hash": "67a31dd59ee8326c5cd0bd6866209682de1ff6f1bcd6c4dc08641a6e2827f192",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/_logstress",
-      "hash": "6db98dad6d07debe09178556abbb6f79967f7b1678f40185112c3b138cb16ced",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/shmtest.sym",
-      "hash": "0385c62ce0e2b58098451b8a38a55a21dd259397d3e17b0138cccd6d3c177a02",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": "user/sync.sym",
-      "hash": "7488e77cdb37b15455518aab28d54a8afe26f90ea5b9b981aa85c49ff62164c2",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/vmtest.o",
-      "hash": "83c2eed015fa01ba95049a12d8047711a81b4c92401bd707af7a2fe89e33f2e1",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/trap.o",
-      "hash": "6de215e8978fbf87b5af00f9edada122cb92f69f0768929e876f4fdbbae9ad57",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/stressfs.c",
-      "hash": "7a88dd1e545ac0207b013430d095e2c45aa692275590d0d997631fa0605f27a1",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/fs.c",
-      "hash": "eb2cab16ab4eac8059e022e5c009c14d12fc35b720dd63e147270a1dbc50eed6",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/kernel.ld",
-      "hash": "5bfb4cc2da14087b472181653b7e0de6639c34222d78f2c1f1f84aa68c7304a8",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/cat.o",
-      "hash": "92ea9f759ebe6dda458079ca51894c1c07b1e5b6780e4fcd41b43c5c01eed242",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/mkdir.sym",
-      "hash": "c2f1c1fe71a1ef123b26dc262a999b0137fed09d4fa2a03ef383d051c085da47",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/user.ld",
-      "hash": "33cf919389b25afe2f6ce8d74eebe5687c42037f9be3453f09ba5f6da158c488",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/bio.o",
-      "hash": "a6bcf161c77fb7db3404fcb0a918e7620b4ef58a36ffd98e1f758398012421a5",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "kernel/fs.h",
-      "hash": "08118f92377d555b5352579518c26ad5093188c6f88257be70d1f122691545a3",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/log.o",
-      "hash": "9ec0d8729785241543fccb63d7fa7c2fb5750f0ff2a22ff020a7678b38a1975e",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "user/_rm",
-      "hash": "8e5d43c12843d68486b47fa88a640269a4bf6fb11a38c89e54936643635b1739",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/mkdir.o",
-      "hash": "4c9e25282d6e8f34797baffc29c6e84b61f2f00ac07c4a1ee699de089cbfead1",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/ulib.o",
-      "hash": "53123976d598797ebead343ce452dce91198627309d58bf0a1e199a0460b962e",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "kernel/proc.o",
-      "hash": "1401a37176262e88c5a9fceef5254c946c65b9a9251d5fc684881b143e383752",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "kernel/swtch.S",
-      "hash": "baff65e42b8f80e3b2ec5e1f67e2033b0b9bd7b35564db998573f576bc816088",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/forktest.c",
-      "hash": "2db82f25cd4f248c31744a88b5cd8d332128c7c0e689d6899077dff1f2c08b35",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/sh.sym",
-      "hash": "2e4e7273a284022ea2ccb6dd7ee5fe8a409a5d580adfcae022f122b156be5886",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "kernel/spinlock.h",
-      "hash": "82e59d9f745045042c74892b7e055bc5339f8ae438362e4b6f0ff962eae6ee36",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/ls.d",
-      "hash": "bb17d00e604030af2f33637c1c22e34f554ebe2b2657d9ca60034f77af3ce96b",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "LICENSE",
-      "hash": "677302f30c9882c1f81b9be8ceda6efd4edff5576b9e02963b6114cf70c3162c",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/_echo",
-      "hash": "7fdf90c471d7e2dc2a06c9b9ee707f299d2feec45083ed167436906968200ab1",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/rm.o",
-      "hash": "8e16edf2f4ebbbe9c776b3eed245e7129caebe0d199fac39d2b03e90d6308e9e",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/zombie.c",
-      "hash": "eae866f906bd4061737c2704e2e50d82cabc9ef7c0aec86fee3472354e752e4a",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "Makefile",
-      "hash": "5af63d9c8f94a198cf47fb0c12818e5501b5cc2bcdeb29e27b9baa993d024b6b",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/kernel.asm",
-      "hash": "edb05ae03412273a6d6ca87ead90d219459965f660be32a297d8e997a231e501",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/trampoline.o",
-      "hash": "54f02775842fe8255fc194842f309fabbada77c34dbe01121fb3f4b2f350f74c",
-      "mod_time": "2026-12-23T13:48:10Z"
-    },
-    {
-      "path": "kernel/kernel.sym",
-      "hash": "9f427b373765c3c4643e5ad18d5961769aa7a7f2277415754b5b7e71a4d1009a",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/sysproc.c",
-      "hash": "d5f4ace4dc51fa32bab416d5006c67f2e571dcd5ab76f5bebd6d8cfca95f2227",
-      "mod_time": "2026-12-23T13:47:46Z"
-    },
-    {
-      "path": "user/cowforktest.c",
-      "hash": "62bdf5a19a6d2cc9fe42e9a4b8daf7de60df7f744ef48143df19a7b9ef3e4c3d",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/sh.o",
-      "hash": "1d5e5abb88ef2db65127545db4cbf618ed37ea1cede897fff5af709fba74b554",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/ulib.c",
-      "hash": "0bb30cebbd735f730e335e807742e0d20ddf5779d534714f558a606aac2d7a4b",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": ".gdbinit.tmpl-riscv",
-      "hash": "dd007a5de2a4375dfff173cae7f3049a00d3a6cd562ae99e4ffa689210e0160f",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "grade-usertests.out",
-      "hash": "1d2686aefa7212ade71d893c149046da6107d83ecb793311ecd88cf92673b4a5",
-      "mod_time": "2026-12-23T13:49:44Z"
-    },
-    {
-      "path": "kernel/elf.h",
-      "hash": "f51c9ad3bed12d4047e5b6aa62086685ad1fa8c1ac0709076f6390eda6306ac5",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/kernelvec.o",
-      "hash": "71a9d4a66a993644ee5eaa5158fd0ff8241f5b8899581451ddb36a32d9108df0",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/_vmtest",
-      "hash": "fe3f3e556c48a1a370695fdbbc5fe6ac89d5cdf23d08c324f5f2de15222c4913",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/echo.d",
-      "hash": "6a4e6990e9cfd69c6aecbe148a03779a91b21a7d70c78a962f96cc4cb83b1acb",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/ls.o",
-      "hash": "f6b578c55514b3e3a89136a8fd0cf7ede7b461c9072bbdd7f7116690da9e11bc",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "kernel/file.h",
-      "hash": "8b1d433b0deca07fab07bb9eb4e750d0b7c869b33f3b448447dbfca5f2814826",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/fs.d",
-      "hash": "03a3f95bde995d2a22e9b668f9dfce937a4c69e4b743d6207ed92ea5f66ab5a0",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "test-xv6.py",
-      "hash": "f5443f54f6797ef7bcf806510ac80424b67efc27d9482018d93afa4df2299a6b",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/_dorphan",
-      "hash": "c2bcebe0e4c04fb1dd4daf52766b87f5c9ffa61502aa9d23345bd8a54da6c354",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/_kill",
-      "hash": "d803fb92450b63c585334209050d43aa60727c590ab8baca119a5233f1e49246",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/rm.sym",
-      "hash": "6ee22d36fe3f3261cb65c402f812fb313cd4795148f4c6387606fd9f4772295c",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/usertests.c",
-      "hash": "caebf5f3dad5511e6a59d8931380d0df9a56646500b9cb403934fa9a6f90c4e8",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "assignment/cow.md",
-      "hash": "3be08c561554c284b1e586c2d7c22abc61aa8e7ccdb9df1db386ce11d5e99d8c",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/shmtest.c",
-      "hash": "7f18ea7d66f9f3e199c8dade8cde1bd6fdd4f09ae66a2c69a256e12299022938",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/testlib.c",
-      "hash": "49c25ce49dacda1b9f4a36a3a7dc4425525d68bafe82fcdb59e60085e9c1d528",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/start.d",
-      "hash": "fa1a7dc77e4e9094fdaa9d1e650ea31da8248130ff7df9ac10bd28cecd518aa4",
-      "mod_time": "2026-12-23T14:57:15Z"
-    },
-    {
-      "path": "user/_grep",
-      "hash": "3eb954b1cdaa41cdb54de2e4f92787774af1bcccceb1666c688fa4e8389a6219",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/dorphan.asm",
-      "hash": "bbcd582ddedb637a7a92ffd3056daf7e862d0b63b0cba1f26fb25971e1e2302b",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/ls.asm",
-      "hash": "8473454f74601a492f1d5dee763008b42023e052a78645622fe43de6e67f40d3",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/ls.sym",
-      "hash": "4bc460757620cafe7f1c9f9ee104fc6faf079009dd5e7ef8485c3b4cffd2a99c",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "kernel/proc.d",
-      "hash": "4e178da567276f58d8dead1de63c45caf56138ff3c3320def38533ae0afce932",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "kernel/shm.c",
-      "hash": "3ce667539f98207c060b8d2dd2e7ca59166a40899d99ec5d643b80f17f063404",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/swtch.o",
-      "hash": "97221b2cc8e23bca3e5c06ed12664094b710dfd8367a6f587224c2a9ec564329",
-      "mod_time": "2026-12-23T13:48:10Z"
-    },
-    {
-      "path": "kernel/virtio_disk.d",
-      "hash": "27ac5166f10283bc2ec2958eb91a93cf7b8c4b1a59ed49f17bdf5e8824e947d1",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "user/ls.c",
-      "hash": "fde93accc14669a7e69ffbd1ed695608fd7d9b307e1e4662734cc8246454e5d6",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/printf.o",
-      "hash": "c39755ec3747021aa89911d1f9a2e7c1c3a71254d35ff16232557094ea29b6ae",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/shmtest.d",
-      "hash": "aa21bc13084029393dfcbaf4accb425c9752c21440e26bced0275f8a884b7ae4",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": "user/umalloc.c",
-      "hash": "510c0c97dc26156ef758aac9823d2c66f3bfa59b8389d4164c22f16ff968b4c5",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/kalloc.o",
-      "hash": "033420f669e0dc72725c14e5af951392f419e2fc3693b8839e147c851c1d2c51",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/cowforktest.d",
-      "hash": "dd06220be424d33defc296ab423f7f1ad13e9037194e8a70f13fe34c34c247ca",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": "user/usertests.d",
-      "hash": "0bdcb09a9fafc6fb0219c2dba0983ae9e5900ef35e41f7fb1e21eb97c0200109",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/zombie.d",
-      "hash": "4dc0905907131ae76f5305af3527bb0eee55b98d1f2df201baa02e9d6c0c7de6",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "grade.py",
-      "hash": "3fa8a83e20236098a918f70c960b7e1a52320b7cb634a9128da636dec53d18d1",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/file.c",
-      "hash": "841aa6375e882ab25891ae228d06fabbeadbb9f4cd43522bc02030bf75b5a675",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/pipe.d",
-      "hash": "ae02c882da7bb82922a9a8f65bf1b0c9d4ad35cd3ec428aeadc7f66cb31907c6",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/sleeplock.o",
-      "hash": "e74febfbb5922387ebb81e2e23d0c37b4e4d386ea9ffdd6b5d22b35eefc62c95",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "user/init.o",
-      "hash": "81af8d4d2d99fd4a2629a228bca16b2cc4e65fe530c286dafb932de57d2246be",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/ln.sym",
-      "hash": "bf0c2607f8d9a51a5bc7078d3cc24c5376f44cede51bc35a3c4bd3adebfff13b",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/sync.c",
-      "hash": "a3c4a87c18c1da9262524de13c4a7011d0a9d9c456c01098a4c204d4ff3d9734",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/zombie.o",
-      "hash": "3f7ca52a6ca3b344d8ac17163ade4af099558c2f907acc50e04dc2f49f216ca4",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/file.d",
-      "hash": "9c72df14c59fd9943a5e5b154e15fe7ecd0a896200367d6f92a26b8589978be8",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/kalloc.d",
-      "hash": "642869d62392bc225fdf9225e79d4c8e26e1235e003ff1b697ad38ffb9c2beb3",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "kernel/pipe.c",
-      "hash": "9de96762b0ea05619c3f3efedd20644392acf14ce62401ef502ff6b796b3cb52",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/syscall.d",
-      "hash": "877d178c798b4715534ee7c9e64e6a0997729b7cead798e28c5e2b516ae0968a",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/_cowforktest",
-      "hash": "a570f8e67b440ddf723b5d8746615db92cac875a743e41dcd647859f80e7add1",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": "user/forktest.o",
-      "hash": "cfa3eb04240e933ebaf9b60ac80d13eba985ee379d785976ca874e101ede2ef1",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "kernel/uart.o",
-      "hash": "7e4a4cee0bc99ab14a82d0c96d7c0ff09e90328170645a973ed2b352a3a5e0a7",
-      "mod_time": "2026-12-23T14:57:15Z"
-    },
-    {
-      "path": "user/cat.c",
-      "hash": "44b0acf6d999a9addc466faa090c8349962a7a51528c8af2e7afae4bf2437df0",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "grade-cowforktest.out",
-      "hash": "1130b8402079a6948d9e0a1ce2f7a79a06627459204b097aa2099c1fd599e176",
-      "mod_time": "2026-12-23T13:48:25Z"
-    },
-    {
-      "path": "kernel/trap.c",
-      "hash": "6b7d192e64c49ce729dd3b597d8ba65e452e4c37d15942bab65660a032b3de60",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/_forphan",
-      "hash": "e7fcfe1e39a973a29ae47121e20324d08528aeaa2562067a9e354d7e85860e2a",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/cowforktest.asm",
-      "hash": "981f844e94ef373bfff10e8b3dcf0c2461bf219fe227757a8ed9c7f929f0aa2c",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": ".dir-locals.el",
-      "hash": "f003e2e21b904bb06f9540e8ae4245ea170e4b031aea8db891b257ab3c46fd0b",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/shm.o",
-      "hash": "72878211a1b4339fbbab6f6c03ce840e7f1f9fa2423f3495322a76ab013c9e53",
-      "mod_time": "2026-12-23T13:48:10Z"
-    },
-    {
-      "path": "kernel/vm.d",
-      "hash": "3e3ab3f0c7ef98cc2dd49405d882684f47f1a922caac500a314659c8ddfea337",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/grind.asm",
-      "hash": "b839cef059d4a09fe6eeb9fffdef9bee7a12789c5ecd71bd03c4bb64b3f90305",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/logstress.o",
-      "hash": "0d6e61158c07d7f327ccd6b441a9b5bc3455f5314a799c745b8f7d350bf2ac49",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "assignment/README.md",
-      "hash": "5c14ace654de76a87e4c5c396932a5e0234be8a4ded2eccfd575a5bbd2a20be1",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/riscv.h",
-      "hash": "7a671e53ca72041012335be53f2758a0bd7010854c540cb751c3941025d3bac6",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/_mkdir",
-      "hash": "388961cd687a1c096c03911e17a28c8ca209b6620de958f351f2b043a828848b",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/ln.asm",
-      "hash": "28d17f5d8f34a3d7411424e6f4e81e2620021a937f2b6f785a2c78c2ae14a448",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/ln.d",
-      "hash": "2be21bb43625078b6900d9f7adb0128d7becc6e6559ebc26b4197c5f17e13379",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/stressfs.o",
-      "hash": "5a8a4482a60093adabee2053533bda064a02d11b688c51c88b9dcef0178a9289",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/syscalltest.o",
-      "hash": "d08554f0e69985370002f536e338ebc43cd57ab91ef2bc5df90823d9c87fec62",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/testlib.d",
-      "hash": "a0abad8788b07e2c9006e6d9ab23688bdc43d79e62013a029f632bbd42621433",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/echo.sym",
-      "hash": "3b3901a68a8af20bfee3e173eb956c8944818f2704e4f3b39a1c76dbf7ac71ec",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "kernel/entry.S",
-      "hash": "bc064b802759060414c3ce9ae94cd8b609d6a7adf42e8bf857899de81da10b2f",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/main.o",
-      "hash": "445fb493d0297996e57b3f2b48b55a627f45e1818907e81ea438a94e4a848731",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/grind.sym",
-      "hash": "c46e528c710dc1a459d3f54e30dab57671373c196e49697469637d46e0d25bd3",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/wc.c",
-      "hash": "89bdbe572fda16deee86b94365754db4e9834f50c7067a8aedac1b5a89edd769",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "README",
-      "hash": "6d6a1a410e19057654d86e86d2b3b921f7de56104ae4de9746406f99554d07e8",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/plic.o",
-      "hash": "c00b4a43bc9176fbf6cd7fa8649e015d1258339fb9ed37b5400030a08a765639",
-      "mod_time": "2026-12-24T11:58:29Z"
+      "path": "kernel/proc.c",
+      "hash": "94d51fba5f720f2fb9937c4a1299b5f47d0c5d4c171464d53261eb476026d87b",
+      "mod_time": "2026-12-23T13:43:47Z"
     },
     {
       "path": "kernel/start.c",
@@ -737,123 +52,23 @@
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "kernel/vm.o",
-      "hash": "7a4d3128c5583047472dadde3b95e1cb9272c230e0d9875068776a8af5ef642a",
-      "mod_time": "2026-12-24T11:58:28Z"
+      "path": "user/cowforktest.o",
+      "hash": "d46fabceaf8403a95859e7296d99585b20bb0349bdad39e82d304c1c60223bf8",
+      "mod_time": "2026-12-24T12:45:13Z"
     },
     {
-      "path": "user/logstress.asm",
-      "hash": "3a2dc66b79e203fd1b3b3e8a88e8ce55105686cf6d2ef67116aac9d21dcfa334",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/mkdir.d",
-      "hash": "614b9d6567ec2522dd4db697dd6c992b0f7efbbb7e80f1f39abc4421923fdebf",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/rm.asm",
-      "hash": "fc0a5afd8de643228bf1131af1cbd93c64f3f278d5b058ba7ac714e1ccc4a627",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "kernel/proc.h",
-      "hash": "01943669d55d1c654951b36b067513b155720d6c836da550ba2a94b9830b961c",
-      "mod_time": "2026-12-20T16:53:02Z"
-    },
-    {
-      "path": "kernel/vm.c",
-      "hash": "35ba18dac3f33b65fce974b1939f21cecc169683f30ca4298214d35f51e9da62",
-      "mod_time": "2026-12-23T13:47:38Z"
-    },
-    {
-      "path": "user/init.d",
-      "hash": "f72adb141d26b613c6456e6de6bdb38a2de2b0ef714219256dac278f5ce745c6",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/testlib.o",
-      "hash": "f743b1042a9f72a1cbb0b1f39bb680058a1176994b4d3e88fdc4632b6709cdfc",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/wc.asm",
-      "hash": "77ad0535999b1c814b8c6cfd50c245eba4fcffd1d04fd083290dde82c9305cde",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "mkfs/mkfs",
-      "hash": "c6fd6d12cc0abb80843d1810474fc30cb2de8e215929927f8e0184e0cd8dc7b1",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/grep.d",
-      "hash": "df2d8594045a5ce9dadf66c89aac1a1ba3e883234e988c4ae9ffca5a5d4e2c6a",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/user.h",
-      "hash": "a5c7095b058483f9222b8d324bd61dd44145669372619f23afcbff3c0174a07f",
+      "path": "assignment/README.md",
+      "hash": "5c14ace654de76a87e4c5c396932a5e0234be8a4ded2eccfd575a5bbd2a20be1",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/usys.pl",
-      "hash": "1ca1c3bcb61f609e5cf57bfb90791962f0a8f589d92d1f25381c7951583dda19",
-      "mod_time": "2026-12-20T16:12:00Z"
+      "path": "kernel/log.d",
+      "hash": "ab465e8aec94098a8086708f74aba9bacd76c5e266f12cfda940c6ae12831a15",
+      "mod_time": "2026-12-24T12:45:11Z"
     },
     {
-      "path": "user/vmtest.d",
-      "hash": "7d5ac80675c849d8276d4504e733d69829e3ac3b1f3cb792e4f985d1008b7cd5",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/types.h",
-      "hash": "2b243b4826114e7b4dfcdb80dd3ce26d50e9f6c3b2acc776d2887ffc1cf19785",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/param.h",
-      "hash": "2f6b4463d8797b5f1d93b6d09eeb554713fc9dbb51dbaaa1a100c5df62f9387c",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/sleeplock.h",
-      "hash": "70e71f5e3ac908740add92f74058f2264cb86f800b9d1ab4099ff37ce457e9e3",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "mkfs/mkfs.c",
-      "hash": "7bb235c8f644713a07cbd4a22b56ff5752c6b376615367342e4435a8b4547eb0",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/forphan.d",
-      "hash": "acfdc5e602a354bbb37ef91ec9369e0e0e2c1ae3d5ffb5f69dee2fe4a1285c1e",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/init.c",
-      "hash": "39f1a20c9d369b9f782eeb5c01ef5fa7747b850adeec0a7a1a6549052d4a0018",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/vmtest.asm",
-      "hash": "aa62abfb44ca5cc28abe3477718d372196715835cec03fc2fcd39b5bbbf0452d",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/uart.c",
-      "hash": "7fb63e6de710c14bb80f64e9acf8729a479f67021f6c20690c81f7c69ad5cb0b",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/dorphan.sym",
-      "hash": "688fd8939c86041924f5d364752791f2c40a31a849fda02d2db0f2b6bc9a5c2b",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/kill.c",
-      "hash": "bed1eb7a8446eb3295f47d07e1c5bf7eeee0473de8ca9a213fe6eb73bf7d3c49",
+      "path": "kernel/main.c",
+      "hash": "56af5e10f12ea1f0f82c4e3ec1216e450c113ce1dab5f3888977b6e7fa4e163d",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
@@ -862,39 +77,54 @@
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/syscalltest.d",
-      "hash": "83fd0bc7773559ed108001011129026e7fe889252b0a43323efd25008fec1dd7",
-      "mod_time": "2026-12-23T13:48:13Z"
+      "path": "kernel/entry.o",
+      "hash": "2c0cef8d2f949d0c4b9bf3e8b9175bd2d897756bedb7f659bbd9013f997699c6",
+      "mod_time": "2026-12-24T12:45:10Z"
     },
     {
-      "path": "user/ulib.d",
-      "hash": "9bd4201ffc247c2433057511e2b7b45fe0a71bf5889398550be836c0956609de",
-      "mod_time": "2026-12-23T13:48:11Z"
+      "path": "kernel/kernelvec.o",
+      "hash": "71a9d4a66a993644ee5eaa5158fd0ff8241f5b8899581451ddb36a32d9108df0",
+      "mod_time": "2026-12-24T12:45:11Z"
     },
     {
-      "path": "user/usys.o",
-      "hash": "d0ad39317db1db53efc19f074a47fc5ac1a281a3df02d2750f9b205befe7fba5",
-      "mod_time": "2026-12-23T13:48:11Z"
+      "path": "user/grep.asm",
+      "hash": "65d6f9e3e5efbb272c621341a3399c5f463df3fba08d2fc37cdaadec80935370",
+      "mod_time": "2026-12-24T12:45:12Z"
     },
     {
-      "path": "kernel/main.d",
-      "hash": "e96460855ae09b84dc24989906acb8b5909ffa35cc9f77f8c751ff4f3a8ef66e",
-      "mod_time": "2026-12-24T11:58:28Z"
+      "path": "user/vmtest.d",
+      "hash": "7d5ac80675c849d8276d4504e733d69829e3ac3b1f3cb792e4f985d1008b7cd5",
+      "mod_time": "2026-12-24T12:45:13Z"
     },
     {
-      "path": "user/echo.c",
-      "hash": "b51803acf48c2c3e87bebf637c941c4a63d21313f0c6d103cd76753eb72b2145",
+      "path": "assignment/syscalls.md",
+      "hash": "2d71f538ea7d99d0d8378df9e742253638049625e32e4931be00105be9e5e202",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/grep.c",
-      "hash": "691a256810d8cd1ac7033750fae8369aac58a9412461c2c03e19ebcb54f5e787",
+      "path": "kernel/bio.c",
+      "hash": "5a0dcfd6266635ba55eaa32611d9e274e3f752402ec0964661bef7a954bd8108",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/sync.o",
-      "hash": "3f6c21b92aa26bc0b99b7ecd40cdd1d75c5727fba60476c30ed26f6e72186b35",
-      "mod_time": "2026-12-23T13:48:13Z"
+      "path": "kernel/elf.h",
+      "hash": "f51c9ad3bed12d4047e5b6aa62086685ad1fa8c1ac0709076f6390eda6306ac5",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_sync",
+      "hash": "3590e2b458b08aeb65416f7ecd1ee40a4598e1bd1f2a4f854130690481ece820",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/grind.d",
+      "hash": "456185727cdeb185b23619ecccb9fd9ef2557a62030a94a2504ca79b900b0940",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/mkdir.d",
+      "hash": "614b9d6567ec2522dd4db697dd6c992b0f7efbbb7e80f1f39abc4421923fdebf",
+      "mod_time": "2026-12-24T12:45:12Z"
     },
     {
       "path": "assignment/shm.md",
@@ -902,48 +132,123 @@
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "kernel/defs.h",
-      "hash": "f1e9cfdb69e0eb9622bca7a483b88f00add52a7c13f10749608a5f02f11e8387",
-      "mod_time": "2026-12-23T14:45:20Z"
+      "path": "kernel/trap.o",
+      "hash": "f9ec2aebff9d85e255846a74b9844e123a4bc55d9f67429ccffb3a0ed745ba68",
+      "mod_time": "2026-12-24T12:45:11Z"
     },
     {
-      "path": "kernel/sysproc.d",
-      "hash": "2a253349fee3c1c871c3ed8a40523ee6076042e9879662fc5cd560d383c2664f",
-      "mod_time": "2026-12-24T11:58:28Z"
+      "path": "user/cat.o",
+      "hash": "92ea9f759ebe6dda458079ca51894c1c07b1e5b6780e4fcd41b43c5c01eed242",
+      "mod_time": "2026-12-24T12:45:12Z"
     },
     {
-      "path": "kernel/virtio.h",
-      "hash": "beb83bae22279e8f0358232139e5e368302e59625b72309ed9a32d7bdcb1f0d8",
+      "path": "user/kill.asm",
+      "hash": "3cb0f64307b6f9f835aa95723a1729b601cfc25ee41b69b0313d51d61b2d468e",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/user.ld",
+      "hash": "33cf919389b25afe2f6ce8d74eebe5687c42037f9be3453f09ba5f6da158c488",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/sh.d",
-      "hash": "98c8babe1a43f3c894e55a472427e3fbe24fc19426cd5c3ea03925914a6441b1",
-      "mod_time": "2026-12-23T13:48:12Z"
+      "path": "kernel/sysproc.o",
+      "hash": "94daf701d70e93a547a526725f2c0f322da0996590872cbca9cac9409f6748d2",
+      "mod_time": "2026-12-24T12:45:11Z"
     },
     {
-      "path": "user/stressfs.d",
-      "hash": "ca771c35c5afd09104243a7b420d6a90fdf923b479e540527e9127a749ff88b9",
-      "mod_time": "2026-12-23T13:48:12Z"
+      "path": "user/_syscalltest",
+      "hash": "864fb2e1f5763461160a7875f9fae0c9c8bfa74b60288f1e834d2094d055d837",
+      "mod_time": "2026-12-24T12:45:13Z"
     },
     {
-      "path": "user/umalloc.o",
-      "hash": "2abf8c9cc848ea0d7175eee45dd2715483bac0133ab06687aa4491f9727d20f2",
-      "mod_time": "2026-12-23T13:48:11Z"
+      "path": "user/init.asm",
+      "hash": "48b271cbe8ec7842a2b21753168a0ce998b07049fe3f19043ed0631037719a9a",
+      "mod_time": "2026-12-24T12:45:12Z"
     },
     {
-      "path": "user/usertests.asm",
-      "hash": "329e3e38f74b5aca3ae3cbc85a7c322392ba607fdb99bc42944daa58149f8176",
-      "mod_time": "2026-12-23T13:48:13Z"
+      "path": "user/ls.d",
+      "hash": "bb17d00e604030af2f33637c1c22e34f554ebe2b2657d9ca60034f77af3ce96b",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/fcntl.h",
+      "hash": "c8c2a7fa8a9c432be55dcd4bd6db9429c88c3a95cec6f79a576968b36048e166",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/file.h",
+      "hash": "8b1d433b0deca07fab07bb9eb4e750d0b7c869b33f3b448447dbfca5f2814826",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/shm.c",
+      "hash": "3ce667539f98207c060b8d2dd2e7ca59166a40899d99ec5d643b80f17f063404",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/uart.c",
+      "hash": "7fb63e6de710c14bb80f64e9acf8729a479f67021f6c20690c81f7c69ad5cb0b",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_ln",
+      "hash": "de14c0e2957c2de8669c2c6d2bec483b585d0ff8b7447dcd946a904cc0750335",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/cat.c",
+      "hash": "44b0acf6d999a9addc466faa090c8349962a7a51528c8af2e7afae4bf2437df0",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/forphan.c",
+      "hash": "500755a5f770f8f7385b867119b43fd6f468fb8130a40050258d0b24f08c7eed",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/forktest.d",
+      "hash": "895d57b6b20ce96472d9446ab6ecc629f92c4f70fd7f74be7ad966030ee93d75",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "grade.py",
+      "hash": "3fa8a83e20236098a918f70c960b7e1a52320b7cb634a9128da636dec53d18d1",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/pipe.c",
+      "hash": "9de96762b0ea05619c3f3efedd20644392acf14ce62401ef502ff6b796b3cb52",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/uart.o",
+      "hash": "7e4a4cee0bc99ab14a82d0c96d7c0ff09e90328170645a973ed2b352a3a5e0a7",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/cowforktest.d",
+      "hash": "dd06220be424d33defc296ab423f7f1ad13e9037194e8a70f13fe34c34c247ca",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/dorphan.c",
+      "hash": "22b733e653f7e845770266f4c79f0c4be3803aa760b8bbc1d34b841f19288ce5",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/forktest.c",
+      "hash": "2db82f25cd4f248c31744a88b5cd8d332128c7c0e689d6899077dff1f2c08b35",
+      "mod_time": "2026-12-20T16:12:00Z"
     },
     {
       "path": "grade-vmtest.out",
-      "hash": "c34dc9daa4ce42aa02c09913419ec42438352c29382c602fd319f981c781cf61",
-      "mod_time": "2026-12-23T13:48:18Z"
+      "hash": "2e229f2780c5d8fb2683ad0b12a6473df29ac5d28b2b9739cccd86ccea2271e5",
+      "mod_time": "2026-12-24T12:45:17Z"
     },
     {
-      "path": "kernel/bio.c",
-      "hash": "5a0dcfd6266635ba55eaa32611d9e274e3f752402ec0964661bef7a954bd8108",
+      "path": "kernel/entry.S",
+      "hash": "bc064b802759060414c3ce9ae94cd8b609d6a7adf42e8bf857899de81da10b2f",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
@@ -952,19 +257,339 @@
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/cowforktest.sym",
-      "hash": "f067978e6ced655be4bd24533294cb61b5333e3a09f052e07698fd3c20d13bbd",
-      "mod_time": "2026-12-23T13:48:14Z"
+      "path": "report.md",
+      "hash": "a9b0bac44d6ffb5fe10659179b34dc9fdc888303c61e43b25cb853f5f05501b2",
+      "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/grind.d",
-      "hash": "456185727cdeb185b23619ecccb9fd9ef2557a62030a94a2504ca79b900b0940",
-      "mod_time": "2026-12-23T13:48:13Z"
+      "path": "user/_stressfs",
+      "hash": "fd04a1aec4d2a7eb53dba14bec12c6b7acc16a5cd8b3c175d7f7b56dfa7ec7c4",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/syscalltest.o",
+      "hash": "d08554f0e69985370002f536e338ebc43cd57ab91ef2bc5df90823d9c87fec62",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "grade-usertests.out",
+      "hash": "1011b593c831ef0810890f348647a5be772150fab488e5db846c38da626d2fbb",
+      "mod_time": "2026-12-24T12:46:19Z"
+    },
+    {
+      "path": "kernel/trap.c",
+      "hash": "8cc77cb43f9706c03bbfb2935bcb89e64b711d3f13b6b029c9bc622d5ca69003",
+      "mod_time": "2026-12-24T12:44:57Z"
+    },
+    {
+      "path": "user/echo.c",
+      "hash": "b51803acf48c2c3e87bebf637c941c4a63d21313f0c6d103cd76753eb72b2145",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/shmtest.c",
+      "hash": "7f18ea7d66f9f3e199c8dade8cde1bd6fdd4f09ae66a2c69a256e12299022938",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/proc.o",
+      "hash": "1401a37176262e88c5a9fceef5254c946c65b9a9251d5fc684881b143e383752",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/cowforktest.c",
+      "hash": "62bdf5a19a6d2cc9fe42e9a4b8daf7de60df7f744ef48143df19a7b9ef3e4c3d",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/forktest.o",
+      "hash": "cfa3eb04240e933ebaf9b60ac80d13eba985ee379d785976ca874e101ede2ef1",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/exec.o",
+      "hash": "702fd952e119bfec5191f5bf61f581158e321191f5c94b3faa4bc1f94decddb2",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/start.o",
+      "hash": "e360d2e502b03d1f227d4fdb730347a65efb95eec94cc984997bf5d1669e7f24",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/ulib.d",
+      "hash": "9bd4201ffc247c2433057511e2b7b45fe0a71bf5889398550be836c0956609de",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/plic.o",
+      "hash": "c00b4a43bc9176fbf6cd7fa8649e015d1258339fb9ed37b5400030a08a765639",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/sysfile.d",
+      "hash": "1265392578b0f87b17727ede2997c304cd8f17110dde817149f3a9747abba3c8",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/cat.asm",
+      "hash": "b6c5837ab05317cc10da99ce88db1fb3da4393b1ae5338dae9e9b6f3ac3c9651",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/stressfs.sym",
+      "hash": "83d72a386e6e7f6820c8ac569b23fe855683a493185df7782ed35feb21478ebd",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/user.h",
+      "hash": "a5c7095b058483f9222b8d324bd61dd44145669372619f23afcbff3c0174a07f",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "fs.img",
+      "hash": "0623632d6825a6d7a29cb7721c26f23199675e6b03f3541179eb8c2f6c4d3b6c",
+      "mod_time": "2026-12-24T12:46:18Z"
+    },
+    {
+      "path": "kernel/main.d",
+      "hash": "e96460855ae09b84dc24989906acb8b5909ffa35cc9f77f8c751ff4f3a8ef66e",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/rm.sym",
+      "hash": "6ee22d36fe3f3261cb65c402f812fb313cd4795148f4c6387606fd9f4772295c",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/stressfs.c",
+      "hash": "7a88dd1e545ac0207b013430d095e2c45aa692275590d0d997631fa0605f27a1",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/memlayout.h",
+      "hash": "6466b580b7cbc2b9256d608ab53db786039b0e20e63dddaad0fb32855149f2e7",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/param.h",
+      "hash": "2f6b4463d8797b5f1d93b6d09eeb554713fc9dbb51dbaaa1a100c5df62f9387c",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/rm.o",
+      "hash": "8e16edf2f4ebbbe9c776b3eed245e7129caebe0d199fac39d2b03e90d6308e9e",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/stressfs.o",
+      "hash": "5a8a4482a60093adabee2053533bda064a02d11b688c51c88b9dcef0178a9289",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/usys.d",
+      "hash": "6e618ddbcd4de7dc556e472dfa309e9d96a0d8bb801220af2925846a4568cca4",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/exec.d",
+      "hash": "75543dbbe94cc449d77b5e489f9b9e772b9023ce637dc1a3806ad875afe0914a",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/init.d",
+      "hash": "f72adb141d26b613c6456e6de6bdb38a2de2b0ef714219256dac278f5ce745c6",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/vm.o",
+      "hash": "025dd13741a785af1223a62762d362ff5defb5fd29de0ec7ef89c873c9b65ad2",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "mkfs/mkfs.c",
+      "hash": "7bb235c8f644713a07cbd4a22b56ff5752c6b376615367342e4435a8b4547eb0",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/cat.sym",
+      "hash": "719c6428f8ae8d889bd4b1a614fb55f733f34eed39f5b1cbbe379c783a276fe0",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/logstress.d",
+      "hash": "7d3c30581617dd0f3dd448adb246ac13a07e422e82dfbf3b40a4433d50c055e8",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/sync.o",
+      "hash": "3f6c21b92aa26bc0b99b7ecd40cdd1d75c5727fba60476c30ed26f6e72186b35",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "kernel/bio.d",
+      "hash": "bac8a42992c9ba531f78c1df0fb7d910266960f978dd30a6c101d668bac02a47",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/_mkdir",
+      "hash": "388961cd687a1c096c03911e17a28c8ca209b6620de958f351f2b043a828848b",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/echo.o",
+      "hash": "1c9b03ba59cf910d88673b8547c013e7e939d4cfa58c7b987daa22d122e2eb7b",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/usertests.c",
+      "hash": "caebf5f3dad5511e6a59d8931380d0df9a56646500b9cb403934fa9a6f90c4e8",
+      "mod_time": "2026-12-20T16:12:00Z"
     },
     {
       "path": "user/wc.sym",
       "hash": "b1bd14c02a8b2359535054c2b9b9732b0475cc48e3dd7aeda4d7752e0e1d1e90",
-      "mod_time": "2026-12-23T13:48:13Z"
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "grade-cowforktest.out",
+      "hash": "d3b6dcecda23fee05c9683cabfe92f1719130e3563ed09b1d483b1a64bccc223",
+      "mod_time": "2026-12-24T12:45:22Z"
+    },
+    {
+      "path": "kernel/kernelvec.S",
+      "hash": "a88f4ea371d9416e9a371ee15a74d5f24b7b2712ac1a1d92ef42015eb2224d3f",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/shm.d",
+      "hash": "6659a0d90d34428400dbaa32f58e6e9d7deb6e663b5889b1101426f709171933",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/sleeplock.c",
+      "hash": "0ddda91203e2ee48285182e165879f25eaf56dc1ba34118e0d7066a34ff455bd",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/string.c",
+      "hash": "67a31dd59ee8326c5cd0bd6866209682de1ff6f1bcd6c4dc08641a6e2827f192",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/ln.asm",
+      "hash": "28d17f5d8f34a3d7411424e6f4e81e2620021a937f2b6f785a2c78c2ae14a448",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/kalloc.c",
+      "hash": "ed38a4a18d761a518136fe62298220de775bd0968959810e0029dbed808c123f",
+      "mod_time": "2026-12-24T12:26:04Z"
+    },
+    {
+      "path": "kernel/pipe.d",
+      "hash": "ae02c882da7bb82922a9a8f65bf1b0c9d4ad35cd3ec428aeadc7f66cb31907c6",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/vm.h",
+      "hash": "ebd5dfc1a2d28cb16a15dea12ac9467bded6ca4bf652f44b580e4c5bef3fb1a3",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/grind.asm",
+      "hash": "b839cef059d4a09fe6eeb9fffdef9bee7a12789c5ecd71bd03c4bb64b3f90305",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/_cowforktest",
+      "hash": "a570f8e67b440ddf723b5d8746615db92cac875a743e41dcd647859f80e7add1",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/_dorphan",
+      "hash": "c2bcebe0e4c04fb1dd4daf52766b87f5c9ffa61502aa9d23345bd8a54da6c354",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/echo.d",
+      "hash": "6a4e6990e9cfd69c6aecbe148a03779a91b21a7d70c78a962f96cc4cb83b1acb",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/ln.c",
+      "hash": "5d797233c2ae45ce210f2d5e7954084fe84c882b7645fba52bb55c6428d768cc",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/vm.c",
+      "hash": "8bbbed0daa777ca919a1880b1295424a8d3ff20cf5510753c22ebc6a6c103fe6",
+      "mod_time": "2026-12-24T12:44:57Z"
+    },
+    {
+      "path": "user/cowforktest.asm",
+      "hash": "981f844e94ef373bfff10e8b3dcf0c2461bf219fe227757a8ed9c7f929f0aa2c",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/init.o",
+      "hash": "81af8d4d2d99fd4a2629a228bca16b2cc4e65fe530c286dafb932de57d2246be",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/sh.c",
+      "hash": "c04d60732c978028605219c567d015ebb347a6d043f9cb1e59fbee5315643f47",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/types.h",
+      "hash": "2b243b4826114e7b4dfcdb80dd3ce26d50e9f6c3b2acc776d2887ffc1cf19785",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_grep",
+      "hash": "3eb954b1cdaa41cdb54de2e4f92787774af1bcccceb1666c688fa4e8389a6219",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "README",
+      "hash": "6d6a1a410e19057654d86e86d2b3b921f7de56104ae4de9746406f99554d07e8",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/main.o",
+      "hash": "efe188a3dc70c8b51a1629c8e766267e027820a6342b1735d4746851622b86e3",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "kernel/string.o",
+      "hash": "f0817cd2586aeef38d23b06ac09002adc12b1ba7b1ee29bd37b331a922130887",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "kernel/vm.d",
+      "hash": "3e3ab3f0c7ef98cc2dd49405d882684f47f1a922caac500a314659c8ddfea337",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/zombie.c",
+      "hash": "eae866f906bd4061737c2704e2e50d82cabc9ef7c0aec86fee3472354e752e4a",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "assignment/setup.md",
+      "hash": "6789b6f00d81d7c5ae2501170f3232077173ea75629eaa9607656b0dcb8af9ff",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/sleeplock.d",
+      "hash": "0a53cde51d6f766c964363b2f55a0d35c243fb36cd527ce09a097023b6ac01ca",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/_logstress",
+      "hash": "6db98dad6d07debe09178556abbb6f79967f7b1678f40185112c3b138cb16ced",
+      "mod_time": "2026-12-24T12:45:13Z"
     },
     {
       "path": ".gitignore",
@@ -972,39 +597,269 @@
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/stressfs.asm",
-      "hash": "02dfd6b34ed035eabf5daa8121527eb045d46d46cfe1a4354c3b39332d5b9b21",
-      "mod_time": "2026-12-23T13:48:12Z"
+      "path": "kernel/file.d",
+      "hash": "9c72df14c59fd9943a5e5b154e15fe7ecd0a896200367d6f92a26b8589978be8",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/cat.d",
+      "hash": "d40c7aed6d4b3dc81a33818a0bed94222fdd98ac413a3cd2c07285adfea2ffa3",
+      "mod_time": "2026-12-24T12:45:12Z"
     },
     {
       "path": "user/syscalltest.asm",
       "hash": "2fc47e9dac9b9264e98373f95ec8b0844513eb3dffd49dae2da0a3290b06faa7",
-      "mod_time": "2026-12-23T13:48:13Z"
+      "mod_time": "2026-12-24T12:45:13Z"
     },
     {
-      "path": "user/usys.S",
-      "hash": "e93a69c0c44e0c59a8709a7c60b977e6c039368ba58d42d1b54782f3c633464d",
-      "mod_time": "2026-12-23T13:48:11Z"
+      "path": "user/vmtest.asm",
+      "hash": "aa62abfb44ca5cc28abe3477718d372196715835cec03fc2fcd39b5bbbf0452d",
+      "mod_time": "2026-12-24T12:45:13Z"
     },
     {
-      "path": "user/wc.d",
-      "hash": "0a1768ec0a05b2e5d06b6162e11b54f7d948c3b2e400849dc633f300f3bc6d85",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/syscall.o",
-      "hash": "f1131852e60ee1b32632030b2f42ffe212bef6a1affb0f0c59b6d18b646326af",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/dorphan.c",
-      "hash": "22b733e653f7e845770266f4c79f0c4be3803aa760b8bbc1d34b841f19288ce5",
+      "path": ".dir-locals.el",
+      "hash": "f003e2e21b904bb06f9540e8ae4245ea170e4b031aea8db891b257ab3c46fd0b",
       "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/kernel.ld",
+      "hash": "5bfb4cc2da14087b472181653b7e0de6639c34222d78f2c1f1f84aa68c7304a8",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/sysfile.o",
+      "hash": "e0d4aedd5328a4cdef00f2623ff87e4c09fcf98ec40532e4a7dab7fe8d0ad189",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/echo.sym",
+      "hash": "3b3901a68a8af20bfee3e173eb956c8944818f2704e4f3b39a1c76dbf7ac71ec",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/sync.d",
+      "hash": "58aa269b200b100716d507b768156333f1272a3b725a0c5d8a877480ad701ec0",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/forphan.asm",
+      "hash": "faab86ad51087c05e8d3e88c688980ee62de0684c3711d31bf09df744837c6a3",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/grind.c",
+      "hash": "a40116e15183bf2738980800289db9b93a509d62403e256613212b8126558355",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/ln.o",
+      "hash": "acc24156881d7b03b0cfa3824d6bbf1973511fb2bcafcca64250bea3b4cf7fc0",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/syscall.c",
+      "hash": "44a18acdf66a09157386123a54f3dc6ec17b434e9361f130b0e5f950c32cdef8",
+      "mod_time": "2026-12-23T13:47:46Z"
+    },
+    {
+      "path": "kernel/virtio_disk.d",
+      "hash": "27ac5166f10283bc2ec2958eb91a93cf7b8c4b1a59ed49f17bdf5e8824e947d1",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/sh.asm",
+      "hash": "2a48adc4cb89211ee18249277811c017972e654e18913c35db13bd88b229f6cc",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/usys.o",
+      "hash": "d0ad39317db1db53efc19f074a47fc5ac1a281a3df02d2750f9b205befe7fba5",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "assignment/cow.md",
+      "hash": "3be08c561554c284b1e586c2d7c22abc61aa8e7ccdb9df1db386ce11d5e99d8c",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/exec.c",
+      "hash": "b93ef7e97e7c701474ae5d9d7a5f0399e7fcf430c47c9bca15d49f4102ebaad2",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/kernel.sym",
+      "hash": "514b9f1cd33a8eb5f6db4cc90419356faf8718851f2cd1a7f14cadf327362651",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/printk.o",
+      "hash": "7fed6edc9852ee5e6aa94942dd682451df06ff10b66684d23c3c96faec9508c5",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/_echo",
+      "hash": "7fdf90c471d7e2dc2a06c9b9ee707f299d2feec45083ed167436906968200ab1",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/dorphan.d",
+      "hash": "25bc7878e4dbe94a822223541db579be424f23583ed7848f328ad126d904cb74",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/grep.d",
+      "hash": "df2d8594045a5ce9dadf66c89aac1a1ba3e883234e988c4ae9ffca5a5d4e2c6a",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/logstress.o",
+      "hash": "0d6e61158c07d7f327ccd6b441a9b5bc3455f5314a799c745b8f7d350bf2ac49",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "kernel/proc.d",
+      "hash": "4e178da567276f58d8dead1de63c45caf56138ff3c3320def38533ae0afce932",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/sh.sym",
+      "hash": "2e4e7273a284022ea2ccb6dd7ee5fe8a409a5d580adfcae022f122b156be5886",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/syscalltest.d",
+      "hash": "83fd0bc7773559ed108001011129026e7fe889252b0a43323efd25008fec1dd7",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/testlib.c",
+      "hash": "49c25ce49dacda1b9f4a36a3a7dc4425525d68bafe82fcdb59e60085e9c1d528",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/ulib.c",
+      "hash": "0bb30cebbd735f730e335e807742e0d20ddf5779d534714f558a606aac2d7a4b",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/uart.d",
+      "hash": "1a40d9389a2c4376e50391678887e9a6fc1f6f9ef5adaf80068f89746ec19b23",
+      "mod_time": "2026-12-24T12:45:10Z"
     },
     {
       "path": "user/dorphan.o",
       "hash": "7c0a6099ac76a3d02cd6a5b2f4e91677134e0a8c2c780d7ccb8058e192ff6d1c",
-      "mod_time": "2026-12-23T13:48:13Z"
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/grind.o",
+      "hash": "bd70a40a8b43b0c0119c13c2260f620881f128f1061812a6a8c74dbb374117c2",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/kill.o",
+      "hash": "7a8b524910468701a2cd350520ffed67751fd0edec41b5c2bbdf586372bd836d",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/defs.h",
+      "hash": "3e509f0a2d1ae2ab3bbc9bdee68ccc5fdeb370f0e839fdfb1d46c681a452e7d8",
+      "mod_time": "2026-12-24T12:32:38Z"
+    },
+    {
+      "path": "kernel/kernel",
+      "hash": "2795ce878175567f66f8bb84f416e73f1daab591b1d6e929dbe1cae0086ae355",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/printk.c",
+      "hash": "a4e6d431a3f56250b4962025290e662ddd211db56567cbba95957df0c4e3b2e3",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_init",
+      "hash": "dbd0e658011f3ca63972eb28493fffd36306f06945ea5fa870c7cd3367452b70",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/dorphan.asm",
+      "hash": "bbcd582ddedb637a7a92ffd3056daf7e862d0b63b0cba1f26fb25971e1e2302b",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/rm.asm",
+      "hash": "fc0a5afd8de643228bf1131af1cbd93c64f3f278d5b058ba7ac714e1ccc4a627",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/file.o",
+      "hash": "5ccbe519ac0301a6a7036a8bc5893aecf9ed29f419ad0c168932990813223a7c",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/log.c",
+      "hash": "62c1a96498b2e345f24ddf13bc81b7bdee89f845d6d8d553f07dbb43ff498f71",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/string.d",
+      "hash": "0cb1a9ce9fc995b441e5ed646bd8da37218cb96789b42eb22001b422fdbb8856",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/umalloc.d",
+      "hash": "0e3fea68be3de5cc5963bbab077a3a315af5154383fc4657f05664c166fea640",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/zombie.sym",
+      "hash": "4454cb883bdf15927b1ce2c95be42fd61e07254210d56f8005212e43eaca0054",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/usertests.d",
+      "hash": "0bdcb09a9fafc6fb0219c2dba0983ae9e5900ef35e41f7fb1e21eb97c0200109",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/console.o",
+      "hash": "88e3dade1f4e2a2356c1f1a85214b9e27a1fc0f5100f4a583f4e6cf89cba1f84",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "kernel/spinlock.d",
+      "hash": "4317d9ae0be5c9991fabac53bea146589fd6dcbeea0d35d411851dcd5c8917db",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/_grind",
+      "hash": "856c29e73136404ffeb706167fe28f7222a977e99fe0442087d3299171068959",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/_forphan",
+      "hash": "e7fcfe1e39a973a29ae47121e20324d08528aeaa2562067a9e354d7e85860e2a",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/cowforktest.sym",
+      "hash": "f067978e6ced655be4bd24533294cb61b5333e3a09f052e07698fd3c20d13bbd",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "kernel/plic.d",
+      "hash": "6c5e50a7d882b810ccfab37557c55702e05cbafc718b002fa788ef9694f70acb",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/_ls",
+      "hash": "429ee1d8309a0865e58dbba82a5be16f6adb483197d1f7eb0aadb3600734e8c3",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/sh.d",
+      "hash": "98c8babe1a43f3c894e55a472427e3fbe24fc19426cd5c3ea03925914a6441b1",
+      "mod_time": "2026-12-24T12:45:12Z"
     },
     {
       "path": "assignment/vm.md",
@@ -1012,63 +867,573 @@
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "kernel/pipe.o",
-      "hash": "584ebf1fab094ab058126283699e07582474ea813233d7dc9f5502d11dc143fe",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/spinlock.d",
-      "hash": "4317d9ae0be5c9991fabac53bea146589fd6dcbeea0d35d411851dcd5c8917db",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/_ln",
-      "hash": "de14c0e2957c2de8669c2c6d2bec483b585d0ff8b7447dcd946a904cc0750335",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/echo.asm",
-      "hash": "75996435e95d52a14ccc661ac7ffa3c44d91f2dad00f58bc2a6d295db6cf6e1b",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/grep.asm",
-      "hash": "65d6f9e3e5efbb272c621341a3399c5f463df3fba08d2fc37cdaadec80935370",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/kill.asm",
-      "hash": "3cb0f64307b6f9f835aa95723a1729b601cfc25ee41b69b0313d51d61b2d468e",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/logstress.sym",
-      "hash": "a1ae48fe72b7d7e2cfb7a86d0f2e5f4c792dd8e5f78fadebcd29478e02b9784b",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "README.md",
-      "hash": "96788ae4d3913b71606bd86081abbaa6f6581b344a2366f5d23d2be2f21b63b4",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "grade-shmtest.out",
-      "hash": "08fd6cdb079d7ac7646eb1f734829ec91f0ae8f9f4b2f070663f2ebc57625f4d",
-      "mod_time": "2026-12-23T13:48:29Z"
-    },
-    {
-      "path": "kernel/kernel",
-      "hash": "f8f232c61fb6ebda5165ab2677841c6510a9678a5a56a3100e6bde7f8377b1ca",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/sleeplock.d",
-      "hash": "0a53cde51d6f766c964363b2f55a0d35c243fb36cd527ce09a097023b6ac01ca",
-      "mod_time": "2026-12-24T11:58:29Z"
+      "path": "grade-syscalltest.out",
+      "hash": "bd1d44ef2f56529e2b2dfe3d634454e2e766d7b45732d56623f111f433ea050a",
+      "mod_time": "2026-12-24T12:45:15Z"
     },
     {
       "path": "kernel/console.c",
       "hash": "d3088059d9591e367b7b15706590e472fe38cc505b22d7d8cf03b8da5de5d699",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/fs.o",
+      "hash": "7c436dbec0ab3db455c4c402c1782542154727bdb11c403e7c224167a2371d57",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/sysproc.c",
+      "hash": "d5f4ace4dc51fa32bab416d5006c67f2e571dcd5ab76f5bebd6d8cfca95f2227",
+      "mod_time": "2026-12-23T13:47:46Z"
+    },
+    {
+      "path": "user/dorphan.sym",
+      "hash": "688fd8939c86041924f5d364752791f2c40a31a849fda02d2db0f2b6bc9a5c2b",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/kill.d",
+      "hash": "1d01e550cf20041e48dd67213ceb617830750174d40a072a2703741f6609113b",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/zombie.d",
+      "hash": "4dc0905907131ae76f5305af3527bb0eee55b98d1f2df201baa02e9d6c0c7de6",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": ".editorconfig",
+      "hash": "149245fa90a4f6d46eb1bb15ff96b397949c9d09d0dfa83e8284da67f30af2f0",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/console.d",
+      "hash": "dbe8363e362b137f809167552c634c506a366308a3c1fb93926dde1fcecf039f",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/_forktest",
+      "hash": "457a582b5b13fc42f980a8aaee901903097688df8bbfce8c71366e5fe1ebcbfb",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/_kill",
+      "hash": "d803fb92450b63c585334209050d43aa60727c590ab8baca119a5233f1e49246",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/ln.sym",
+      "hash": "bf0c2607f8d9a51a5bc7078d3cc24c5376f44cede51bc35a3c4bd3adebfff13b",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/zombie.o",
+      "hash": "3f7ca52a6ca3b344d8ac17163ade4af099558c2f907acc50e04dc2f49f216ca4",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "kernel/sysproc.d",
+      "hash": "2a253349fee3c1c871c3ed8a40523ee6076042e9879662fc5cd560d383c2664f",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/syscalltest.sym",
+      "hash": "820893e3263a04633f5ac29fd33de12c83005d6c2e871b71a74023def87f732d",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/testlib.o",
+      "hash": "f743b1042a9f72a1cbb0b1f39bb680058a1176994b4d3e88fdc4632b6709cdfc",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/start.d",
+      "hash": "fa1a7dc77e4e9094fdaa9d1e650ea31da8248130ff7df9ac10bd28cecd518aa4",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/shmtest.sym",
+      "hash": "0385c62ce0e2b58098451b8a38a55a21dd259397d3e17b0138cccd6d3c177a02",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/vmtest.c",
+      "hash": "8d92183ec9453a8684631df64f00041c6b9dac8f94081709a957cd3311e2d5d5",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/log.o",
+      "hash": "9ec0d8729785241543fccb63d7fa7c2fb5750f0ff2a22ff020a7678b38a1975e",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/sleeplock.o",
+      "hash": "e74febfbb5922387ebb81e2e23d0c37b4e4d386ea9ffdd6b5d22b35eefc62c95",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/syscall.d",
+      "hash": "877d178c798b4715534ee7c9e64e6a0997729b7cead798e28c5e2b516ae0968a",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/trap.d",
+      "hash": "69e32576f40551d74779181bdf064b7877e2576d827d5184ef7f669f6709143d",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/grep.o",
+      "hash": "110530e08fad604e6539f48a5ee13994e759c02f4873a0d97705547995510aeb",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/grind.sym",
+      "hash": "c46e528c710dc1a459d3f54e30dab57671373c196e49697469637d46e0d25bd3",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/kill.c",
+      "hash": "bed1eb7a8446eb3295f47d07e1c5bf7eeee0473de8ca9a213fe6eb73bf7d3c49",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/ln.d",
+      "hash": "2be21bb43625078b6900d9f7adb0128d7becc6e6559ebc26b4197c5f17e13379",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/syscall.h",
+      "hash": "0d4fc435dfb7cb0865f35a3d4abf15145ac2acfd547e1ce4a9611fb332462d99",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_sh",
+      "hash": "4645436242c065a376730ef018fd0e5ea0d9153d2034ab81205d13050da143cb",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/logstress.c",
+      "hash": "86adae4bd36a98232d96b3febf7050b1b60153bf377e1a4e4428fe793fc24a21",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/wc.d",
+      "hash": "0a1768ec0a05b2e5d06b6162e11b54f7d948c3b2e400849dc633f300f3bc6d85",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": ".gdbinit.tmpl-riscv",
+      "hash": "dd007a5de2a4375dfff173cae7f3049a00d3a6cd562ae99e4ffa689210e0160f",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_zombie",
+      "hash": "bc1b9a96ab9174481d77cffe05bb2b185f2b64596a64417e6d4ff39da25907d6",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/echo.asm",
+      "hash": "75996435e95d52a14ccc661ac7ffa3c44d91f2dad00f58bc2a6d295db6cf6e1b",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/vmtest.sym",
+      "hash": "fa6d02131afbc5f9fd8f360fe620596e469a21fea524c36b21ece2478e8e71b9",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/wc.c",
+      "hash": "89bdbe572fda16deee86b94365754db4e9834f50c7067a8aedac1b5a89edd769",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "grade-shmtest.out",
+      "hash": "3ee971678a401b19dda8767333a4adb6eba5d6667b72f83f3d608326e8296243",
+      "mod_time": "2026-12-24T12:45:25Z"
+    },
+    {
+      "path": "kernel/riscv.h",
+      "hash": "7a671e53ca72041012335be53f2758a0bd7010854c540cb751c3941025d3bac6",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_shmtest",
+      "hash": "36a26bec976d970115a71d243ece607699ae04f8318322ea299843cfd910288a",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/kill.sym",
+      "hash": "e29ad0c447ff4e246992a0c4d71e99d2bf073658bf944b08d9b2a9aaf2401db1",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/ls.c",
+      "hash": "fde93accc14669a7e69ffbd1ed695608fd7d9b307e1e4662734cc8246454e5d6",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/shmtest.o",
+      "hash": "834fd1bedc7a3aa68e14802fddafc143179536e7ca9427752687deb459ae0c09",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/sync.sym",
+      "hash": "7488e77cdb37b15455518aab28d54a8afe26f90ea5b9b981aa85c49ff62164c2",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/umalloc.c",
+      "hash": "510c0c97dc26156ef758aac9823d2c66f3bfa59b8389d4164c22f16ff968b4c5",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/grep.sym",
+      "hash": "068956182553e9609431a9cb79feab3c7a50ea05705cfc08a77b949f912ff326",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/usertests.asm",
+      "hash": "329e3e38f74b5aca3ae3cbc85a7c322392ba607fdb99bc42944daa58149f8176",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "kernel/bio.o",
+      "hash": "62f24d8e7889a5e510ff6ba1b7e12058cdb696cd66cc81094ee7d064546e8e3b",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/syscall.o",
+      "hash": "f1131852e60ee1b32632030b2f42ffe212bef6a1affb0f0c59b6d18b646326af",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/virtio_disk.o",
+      "hash": "3fb28fd70228e80e484d9c81ac69dddf44aa63efb68ba843ed79eb497d644355",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "mkfs/mkfs",
+      "hash": "c6fd6d12cc0abb80843d1810474fc30cb2de8e215929927f8e0184e0cd8dc7b1",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/forktest.asm",
+      "hash": "0fef917dddf0ca661ef840c26e78790cd63528f2ffa72a7639970e2205ab47b7",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/init.c",
+      "hash": "39f1a20c9d369b9f782eeb5c01ef5fa7747b850adeec0a7a1a6549052d4a0018",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/umalloc.o",
+      "hash": "2abf8c9cc848ea0d7175eee45dd2715483bac0133ab06687aa4491f9727d20f2",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": ".clang-format",
+      "hash": "473394ee6f212436d88b3747c2d2835a8adc427520c7c598198fc86b59ca672c",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/file.c",
+      "hash": "841aa6375e882ab25891ae228d06fabbeadbb9f4cd43522bc02030bf75b5a675",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/spinlock.o",
+      "hash": "6654a929e9ac5023ac258f9a60c0e4f8daa0a6c5a64aa039c49b0f24cf71ad16",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "user/_rm",
+      "hash": "8e5d43c12843d68486b47fa88a640269a4bf6fb11a38c89e54936643635b1739",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/logstress.sym",
+      "hash": "a1ae48fe72b7d7e2cfb7a86d0f2e5f4c792dd8e5f78fadebcd29478e02b9784b",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/rm.c",
+      "hash": "fa81e84bc38dffa25cf4387dcf52781b41822fd65077ab6eb3296fefb14fe551",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/shmtest.d",
+      "hash": "aa21bc13084029393dfcbaf4accb425c9752c21440e26bced0275f8a884b7ae4",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/usys.S",
+      "hash": "e93a69c0c44e0c59a8709a7c60b977e6c039368ba58d42d1b54782f3c633464d",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/fs.d",
+      "hash": "03a3f95bde995d2a22e9b668f9dfce937a4c69e4b743d6207ed92ea5f66ab5a0",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/spinlock.c",
+      "hash": "9f7911af4c249f5b9af5ea28c7b97b675a3e5daf3285cd84458b66e12f1c4851",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/spinlock.h",
+      "hash": "82e59d9f745045042c74892b7e055bc5339f8ae438362e4b6f0ff962eae6ee36",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/trampoline.o",
+      "hash": "54f02775842fe8255fc194842f309fabbada77c34dbe01121fb3f4b2f350f74c",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/virtio_disk.c",
+      "hash": "ea2074da81f9f1f7ef808aac832982f4ccfc6b3bad8d1df7a8c037737ed17186",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/forphan.o",
+      "hash": "0bc895d869b5300d65da8de25b9f7a7130dbfcbe7d34ebfd81289581937dff81",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/ls.asm",
+      "hash": "8473454f74601a492f1d5dee763008b42023e052a78645622fe43de6e67f40d3",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/mkdir.sym",
+      "hash": "c2f1c1fe71a1ef123b26dc262a999b0137fed09d4fa2a03ef383d051c085da47",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "LICENSE",
+      "hash": "677302f30c9882c1f81b9be8ceda6efd4edff5576b9e02963b6114cf70c3162c",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/sleeplock.h",
+      "hash": "70e71f5e3ac908740add92f74058f2264cb86f800b9d1ab4099ff37ce457e9e3",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/printf.d",
+      "hash": "1aa92f57812d24c346ca45389a4a6cc0e3e2a4cb5424ec9f98a56c3eae08246d",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/usertests.o",
+      "hash": "2739b1294def02d091b91046ea677ae65fe1b4fcc5dc52c622ba5d7a96c64914",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/wc.o",
+      "hash": "2e0783963ee4222a121bfbca908a1c3d3a08a0fc659d921d90821f23c96c0ae2",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "kernel/kernel.asm",
+      "hash": "4a7c6a1fed72587e0543498fcf0fb409236955ffefa13c4860ec819a53acf243",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/forphan.d",
+      "hash": "acfdc5e602a354bbb37ef91ec9369e0e0e2c1ae3d5ffb5f69dee2fe4a1285c1e",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/mkdir.o",
+      "hash": "4c9e25282d6e8f34797baffc29c6e84b61f2f00ac07c4a1ee699de089cbfead1",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/printf.o",
+      "hash": "c39755ec3747021aa89911d1f9a2e7c1c3a71254d35ff16232557094ea29b6ae",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/sync.c",
+      "hash": "a3c4a87c18c1da9262524de13c4a7011d0a9d9c456c01098a4c204d4ff3d9734",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/ulib.o",
+      "hash": "53123976d598797ebead343ce452dce91198627309d58bf0a1e199a0460b962e",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/wc.asm",
+      "hash": "77ad0535999b1c814b8c6cfd50c245eba4fcffd1d04fd083290dde82c9305cde",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/zombie.asm",
+      "hash": "7e121e87ea8a4acfb61f4f7d1854a95b9ce3cc9959acf40e89223bd1eab73b03",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": ".github/workflows/test.yml",
+      "hash": "5167581f2605746add36837263a43c1a4cec82f7d35e85c4ae0563ff37130b42",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/pipe.o",
+      "hash": "584ebf1fab094ab058126283699e07582474ea813233d7dc9f5502d11dc143fe",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "kernel/proc.h",
+      "hash": "01943669d55d1c654951b36b067513b155720d6c836da550ba2a94b9830b961c",
+      "mod_time": "2026-12-20T16:53:02Z"
+    },
+    {
+      "path": "kernel/stat.h",
+      "hash": "653da9a25a16140de6733b0fa87d2988d0dee962fe75ab5f17fcb50d19e3f8be",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "test-xv6.py",
+      "hash": "f5443f54f6797ef7bcf806510ac80424b67efc27d9482018d93afa4df2299a6b",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_vmtest",
+      "hash": "fe3f3e556c48a1a370695fdbbc5fe6ac89d5cdf23d08c324f5f2de15222c4913",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/ls.sym",
+      "hash": "4bc460757620cafe7f1c9f9ee104fc6faf079009dd5e7ef8485c3b4cffd2a99c",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/mkdir.c",
+      "hash": "86c0730a6ae8088a9fa19b0efebf8c59eea9cff20da5a2d4bb3d89f3c1c8c836",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/swtch.o",
+      "hash": "97221b2cc8e23bca3e5c06ed12664094b710dfd8367a6f587224c2a9ec564329",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/mkdir.asm",
+      "hash": "08e62bf8a4cfccedd8b4972e4e6971a4c3f8243fb453b993738f50773cce808a",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/sync.asm",
+      "hash": "6108404f0a40f23ec08e3d126cebf37469b0db825defa3e16bbd76246907b6cc",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/stressfs.d",
+      "hash": "ca771c35c5afd09104243a7b420d6a90fdf923b479e540527e9127a749ff88b9",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/usys.pl",
+      "hash": "1ca1c3bcb61f609e5cf57bfb90791962f0a8f589d92d1f25381c7951583dda19",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "Makefile",
+      "hash": "5af63d9c8f94a198cf47fb0c12818e5501b5cc2bcdeb29e27b9baa993d024b6b",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/kalloc.d",
+      "hash": "642869d62392bc225fdf9225e79d4c8e26e1235e003ff1b697ad38ffb9c2beb3",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "kernel/plic.c",
+      "hash": "0c534dd2113284dc6a9f0731c47c36d85786ad3f65ac27cd33f077aa6f1f47e0",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/virtio.h",
+      "hash": "beb83bae22279e8f0358232139e5e368302e59625b72309ed9a32d7bdcb1f0d8",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "user/_usertests",
+      "hash": "e3ede117631d1fe919fcdd48a48cb95a7d5287eac04dfb9e8a28187b9c0d2e72",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/_wc",
+      "hash": "ea02efae2c93f597c6d3f2adc2075b3a83c0afae7f137db433eaff60b69f7e26",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/forphan.sym",
+      "hash": "e8b6657cc8c30e9f197948428a3ad7192108c34c2f0a13e80efa4d70614dd13a",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/rm.d",
+      "hash": "9ccf5b1ef332591b9717a51860a783c351d7574f3daa39fabffe49a015d066bf",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "kernel/kalloc.o",
+      "hash": "e8847f1c175fc1ac79339894f617b13dd1c73540bfb1e300109f4aa6a9cbb9d3",
+      "mod_time": "2026-12-24T12:45:10Z"
+    },
+    {
+      "path": "kernel/memstat.h",
+      "hash": "ec15af2de029a8888e782d4c11c67e1173b2f12e1fecaca43cc3a4d05f74a433",
+      "mod_time": "2026-12-20T16:12:00Z"
+    },
+    {
+      "path": "kernel/shm.o",
+      "hash": "72878211a1b4339fbbab6f6c03ce840e7f1f9fa2423f3495322a76ab013c9e53",
+      "mod_time": "2026-12-24T12:45:11Z"
+    },
+    {
+      "path": "user/init.sym",
+      "hash": "feb3c350ff3b30629d26aaf531432b8bc00bf3da225e31195e42a9c3bae728f3",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/ls.o",
+      "hash": "f6b578c55514b3e3a89136a8fd0cf7ede7b461c9072bbdd7f7116690da9e11bc",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/stressfs.asm",
+      "hash": "02dfd6b34ed035eabf5daa8121527eb045d46d46cfe1a4354c3b39332d5b9b21",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/testlib.d",
+      "hash": "a0abad8788b07e2c9006e6d9ab23688bdc43d79e62013a029f632bbd42621433",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/usertests.sym",
+      "hash": "aab50daa6fc47bcb5f6da8e70f4cf2102e06df19d826de7d718fab63bb9de958",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "user/_cat",
+      "hash": "fd38dd5b35164f7c973e549e439f21f8e6a18f618c4f884cf1c45e4feffdcd8f",
+      "mod_time": "2026-12-24T12:45:12Z"
+    },
+    {
+      "path": "user/shmtest.asm",
+      "hash": "d1b1d667a4e098232b6539ed14790e814d23fe2c22eafbf0d595f32822440056",
+      "mod_time": "2026-12-24T12:45:13Z"
+    },
+    {
+      "path": "kernel/swtch.S",
+      "hash": "baff65e42b8f80e3b2ec5e1f67e2033b0b9bd7b35564db998573f576bc816088",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
@@ -1077,194 +1442,19 @@
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/forktest.d",
-      "hash": "895d57b6b20ce96472d9446ab6ecc629f92c4f70fd7f74be7ad966030ee93d75",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/mkdir.c",
-      "hash": "86c0730a6ae8088a9fa19b0efebf8c59eea9cff20da5a2d4bb3d89f3c1c8c836",
+      "path": "user/grep.c",
+      "hash": "691a256810d8cd1ac7033750fae8369aac58a9412461c2c03e19ebcb54f5e787",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/stressfs.sym",
-      "hash": "83d72a386e6e7f6820c8ac569b23fe855683a493185df7782ed35feb21478ebd",
-      "mod_time": "2026-12-23T13:48:12Z"
+      "path": "user/logstress.asm",
+      "hash": "3a2dc66b79e203fd1b3b3e8a88e8ce55105686cf6d2ef67116aac9d21dcfa334",
+      "mod_time": "2026-12-24T12:45:13Z"
     },
     {
-      "path": "user/_forktest",
-      "hash": "457a582b5b13fc42f980a8aaee901903097688df8bbfce8c71366e5fe1ebcbfb",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/_sync",
-      "hash": "3590e2b458b08aeb65416f7ecd1ee40a4598e1bd1f2a4f854130690481ece820",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/cowforktest.o",
-      "hash": "d46fabceaf8403a95859e7296d99585b20bb0349bdad39e82d304c1c60223bf8",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": "user/umalloc.d",
-      "hash": "0e3fea68be3de5cc5963bbab077a3a315af5154383fc4657f05664c166fea640",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "user/usertests.o",
-      "hash": "2739b1294def02d091b91046ea677ae65fe1b4fcc5dc52c622ba5d7a96c64914",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/memlayout.h",
-      "hash": "6466b580b7cbc2b9256d608ab53db786039b0e20e63dddaad0fb32855149f2e7",
+      "path": "README.md",
+      "hash": "96788ae4d3913b71606bd86081abbaa6f6581b344a2366f5d23d2be2f21b63b4",
       "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/plic.c",
-      "hash": "0c534dd2113284dc6a9f0731c47c36d85786ad3f65ac27cd33f077aa6f1f47e0",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/sleeplock.c",
-      "hash": "0ddda91203e2ee48285182e165879f25eaf56dc1ba34118e0d7066a34ff455bd",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/_init",
-      "hash": "dbd0e658011f3ca63972eb28493fffd36306f06945ea5fa870c7cd3367452b70",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/_shmtest",
-      "hash": "36a26bec976d970115a71d243ece607699ae04f8318322ea299843cfd910288a",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": "user/init.asm",
-      "hash": "48b271cbe8ec7842a2b21753168a0ce998b07049fe3f19043ed0631037719a9a",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "kernel/memstat.h",
-      "hash": "ec15af2de029a8888e782d4c11c67e1173b2f12e1fecaca43cc3a4d05f74a433",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/shm.d",
-      "hash": "6659a0d90d34428400dbaa32f58e6e9d7deb6e663b5889b1101426f709171933",
-      "mod_time": "2026-12-23T13:48:10Z"
-    },
-    {
-      "path": "user/_ls",
-      "hash": "429ee1d8309a0865e58dbba82a5be16f6adb483197d1f7eb0aadb3600734e8c3",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/grep.sym",
-      "hash": "068956182553e9609431a9cb79feab3c7a50ea05705cfc08a77b949f912ff326",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/syscalltest.sym",
-      "hash": "820893e3263a04633f5ac29fd33de12c83005d6c2e871b71a74023def87f732d",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "report.md",
-      "hash": "a9b0bac44d6ffb5fe10659179b34dc9fdc888303c61e43b25cb853f5f05501b2",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/forphan.o",
-      "hash": "0bc895d869b5300d65da8de25b9f7a7130dbfcbe7d34ebfd81289581937dff81",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/vmtest.c",
-      "hash": "8d92183ec9453a8684631df64f00041c6b9dac8f94081709a957cd3311e2d5d5",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/console.o",
-      "hash": "88e3dade1f4e2a2356c1f1a85214b9e27a1fc0f5100f4a583f4e6cf89cba1f84",
-      "mod_time": "2026-12-23T14:57:15Z"
-    },
-    {
-      "path": "kernel/stat.h",
-      "hash": "653da9a25a16140de6733b0fa87d2988d0dee962fe75ab5f17fcb50d19e3f8be",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/_stressfs",
-      "hash": "fd04a1aec4d2a7eb53dba14bec12c6b7acc16a5cd8b3c175d7f7b56dfa7ec7c4",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/_usertests",
-      "hash": "e3ede117631d1fe919fcdd48a48cb95a7d5287eac04dfb9e8a28187b9c0d2e72",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/file.o",
-      "hash": "5ccbe519ac0301a6a7036a8bc5893aecf9ed29f419ad0c168932990813223a7c",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "user/sync.asm",
-      "hash": "6108404f0a40f23ec08e3d126cebf37469b0db825defa3e16bbd76246907b6cc",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/entry.o",
-      "hash": "2c0cef8d2f949d0c4b9bf3e8b9175bd2d897756bedb7f659bbd9013f997699c6",
-      "mod_time": "2026-12-23T13:48:09Z"
-    },
-    {
-      "path": "kernel/main.c",
-      "hash": "56af5e10f12ea1f0f82c4e3ec1216e450c113ce1dab5f3888977b6e7fa4e163d",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/spinlock.c",
-      "hash": "9f7911af4c249f5b9af5ea28c7b97b675a3e5daf3285cd84458b66e12f1c4851",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/start.o",
-      "hash": "e360d2e502b03d1f227d4fdb730347a65efb95eec94cc984997bf5d1669e7f24",
-      "mod_time": "2026-12-23T14:57:15Z"
-    },
-    {
-      "path": "kernel/virtio_disk.o",
-      "hash": "3fb28fd70228e80e484d9c81ac69dddf44aa63efb68ba843ed79eb497d644355",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "user/kill.d",
-      "hash": "1d01e550cf20041e48dd67213ceb617830750174d40a072a2703741f6609113b",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/printf.d",
-      "hash": "1aa92f57812d24c346ca45389a4a6cc0e3e2a4cb5424ec9f98a56c3eae08246d",
-      "mod_time": "2026-12-23T13:48:11Z"
-    },
-    {
-      "path": "kernel/trap.d",
-      "hash": "69e32576f40551d74779181bdf064b7877e2576d827d5184ef7f669f6709143d",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "kernel/uart.d",
-      "hash": "1a40d9389a2c4376e50391678887e9a6fc1f6f9ef5adaf80068f89746ec19b23",
-      "mod_time": "2026-12-23T14:57:15Z"
-    },
-    {
-      "path": "user/_cat",
-      "hash": "fd38dd5b35164f7c973e549e439f21f8e6a18f618c4f884cf1c45e4feffdcd8f",
-      "mod_time": "2026-12-23T13:48:11Z"
     },
     {
       "path": "kernel/buf.h",
@@ -1272,228 +1462,38 @@
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/_syscalltest",
-      "hash": "864fb2e1f5763461160a7875f9fae0c9c8bfa74b60288f1e834d2094d055d837",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/_wc",
-      "hash": "ea02efae2c93f597c6d3f2adc2075b3a83c0afae7f137db433eaff60b69f7e26",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/_zombie",
-      "hash": "bc1b9a96ab9174481d77cffe05bb2b185f2b64596a64417e6d4ff39da25907d6",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/sync.d",
-      "hash": "58aa269b200b100716d507b768156333f1272a3b725a0c5d8a877480ad701ec0",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/exec.o",
-      "hash": "702fd952e119bfec5191f5bf61f581158e321191f5c94b3faa4bc1f94decddb2",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": ".clang-format",
-      "hash": "473394ee6f212436d88b3747c2d2835a8adc427520c7c598198fc86b59ca672c",
+      "path": "kernel/fs.h",
+      "hash": "08118f92377d555b5352579518c26ad5093188c6f88257be70d1f122691545a3",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "grade-syscalltest.out",
-      "hash": "bd1d44ef2f56529e2b2dfe3d634454e2e766d7b45732d56623f111f433ea050a",
-      "mod_time": "2026-12-23T13:48:16Z"
-    },
-    {
-      "path": "kernel/syscall.c",
-      "hash": "44a18acdf66a09157386123a54f3dc6ec17b434e9361f130b0e5f950c32cdef8",
-      "mod_time": "2026-12-23T13:47:46Z"
-    },
-    {
-      "path": "kernel/virtio_disk.c",
-      "hash": "ea2074da81f9f1f7ef808aac832982f4ccfc6b3bad8d1df7a8c037737ed17186",
+      "path": "kernel/fs.c",
+      "hash": "eb2cab16ab4eac8059e022e5c009c14d12fc35b720dd63e147270a1dbc50eed6",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "user/sh.asm",
-      "hash": "2a48adc4cb89211ee18249277811c017972e654e18913c35db13bd88b229f6cc",
-      "mod_time": "2026-12-23T13:48:12Z"
+      "path": "user/sh.o",
+      "hash": "1d5e5abb88ef2db65127545db4cbf618ed37ea1cede897fff5af709fba74b554",
+      "mod_time": "2026-12-24T12:45:12Z"
     },
     {
-      "path": "user/sh.c",
-      "hash": "c04d60732c978028605219c567d015ebb347a6d043f9cb1e59fbee5315643f47",
+      "path": "user/syscalltest.c",
+      "hash": "88e7b46f9ad2e0710815f4fc96e3745606a0cf078db77c942bdb7f0b229dc004",
       "mod_time": "2026-12-20T16:12:00Z"
     },
     {
-      "path": "kernel/exec.d",
-      "hash": "75543dbbe94cc449d77b5e489f9b9e772b9023ce637dc1a3806ad875afe0914a",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/plic.d",
-      "hash": "6c5e50a7d882b810ccfab37557c55702e05cbafc718b002fa788ef9694f70acb",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "user/kill.sym",
-      "hash": "e29ad0c447ff4e246992a0c4d71e99d2bf073658bf944b08d9b2a9aaf2401db1",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": ".editorconfig",
-      "hash": "149245fa90a4f6d46eb1bb15ff96b397949c9d09d0dfa83e8284da67f30af2f0",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/log.c",
-      "hash": "62c1a96498b2e345f24ddf13bc81b7bdee89f845d6d8d553f07dbb43ff498f71",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/spinlock.o",
-      "hash": "6654a929e9ac5023ac258f9a60c0e4f8daa0a6c5a64aa039c49b0f24cf71ad16",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "user/forphan.c",
-      "hash": "500755a5f770f8f7385b867119b43fd6f468fb8130a40050258d0b24f08c7eed",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "user/grind.c",
-      "hash": "a40116e15183bf2738980800289db9b93a509d62403e256613212b8126558355",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": ".github/workflows/test.yml",
-      "hash": "5167581f2605746add36837263a43c1a4cec82f7d35e85c4ae0563ff37130b42",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/bio.d",
-      "hash": "bac8a42992c9ba531f78c1df0fb7d910266960f978dd30a6c101d668bac02a47",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "kernel/fs.o",
-      "hash": "7c436dbec0ab3db455c4c402c1782542154727bdb11c403e7c224167a2371d57",
-      "mod_time": "2026-12-24T11:58:28Z"
-    },
-    {
-      "path": "kernel/printk.d",
-      "hash": "16e9c45268f2c64afc32ae72a0ba0af38f323e6c8b7788ca8cd60742610ec7eb",
-      "mod_time": "2026-12-23T14:57:15Z"
-    },
-    {
-      "path": "kernel/proc.c",
-      "hash": "94d51fba5f720f2fb9937c4a1299b5f47d0c5d4c171464d53261eb476026d87b",
-      "mod_time": "2026-12-23T13:43:47Z"
-    },
-    {
-      "path": "user/echo.o",
-      "hash": "1c9b03ba59cf910d88673b8547c013e7e939d4cfa58c7b987daa22d122e2eb7b",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/grep.o",
-      "hash": "110530e08fad604e6539f48a5ee13994e759c02f4873a0d97705547995510aeb",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "kernel/kernelvec.S",
-      "hash": "a88f4ea371d9416e9a371ee15a74d5f24b7b2712ac1a1d92ef42015eb2224d3f",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/string.o",
-      "hash": "f0817cd2586aeef38d23b06ac09002adc12b1ba7b1ee29bd37b331a922130887",
-      "mod_time": "2026-12-23T13:48:09Z"
-    },
-    {
-      "path": "user/forktest.asm",
-      "hash": "0fef917dddf0ca661ef840c26e78790cd63528f2ffa72a7639970e2205ab47b7",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/kill.o",
-      "hash": "7a8b524910468701a2cd350520ffed67751fd0edec41b5c2bbdf586372bd836d",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/forphan.sym",
-      "hash": "e8b6657cc8c30e9f197948428a3ad7192108c34c2f0a13e80efa4d70614dd13a",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "kernel/kalloc.c",
-      "hash": "6f65509731490b8f094ffd58020c849526b3393bc4a322a3a632877865063163",
-      "mod_time": "2026-12-24T11:58:23Z"
-    },
-    {
-      "path": "kernel/log.d",
-      "hash": "ab465e8aec94098a8086708f74aba9bacd76c5e266f12cfda940c6ae12831a15",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "kernel/syscall.h",
-      "hash": "0d4fc435dfb7cb0865f35a3d4abf15145ac2acfd547e1ce4a9611fb332462d99",
-      "mod_time": "2026-12-20T16:12:00Z"
-    },
-    {
-      "path": "kernel/sysfile.d",
-      "hash": "1265392578b0f87b17727ede2997c304cd8f17110dde817149f3a9747abba3c8",
-      "mod_time": "2026-12-24T11:58:29Z"
-    },
-    {
-      "path": "user/grind.o",
-      "hash": "bd70a40a8b43b0c0119c13c2260f620881f128f1061812a6a8c74dbb374117c2",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/shmtest.o",
-      "hash": "834fd1bedc7a3aa68e14802fddafc143179536e7ca9427752687deb459ae0c09",
-      "mod_time": "2026-12-23T13:48:14Z"
-    },
-    {
-      "path": "user/zombie.sym",
-      "hash": "4454cb883bdf15927b1ce2c95be42fd61e07254210d56f8005212e43eaca0054",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/_sh",
-      "hash": "4645436242c065a376730ef018fd0e5ea0d9153d2034ab81205d13050da143cb",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/cat.sym",
-      "hash": "719c6428f8ae8d889bd4b1a614fb55f733f34eed39f5b1cbbe379c783a276fe0",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/cat.asm",
-      "hash": "b6c5837ab05317cc10da99ce88db1fb3da4393b1ae5338dae9e9b6f3ac3c9651",
-      "mod_time": "2026-12-23T13:48:12Z"
-    },
-    {
-      "path": "user/forphan.asm",
-      "hash": "faab86ad51087c05e8d3e88c688980ee62de0684c3711d31bf09df744837c6a3",
-      "mod_time": "2026-12-23T13:48:13Z"
-    },
-    {
-      "path": "user/logstress.d",
-      "hash": "7d3c30581617dd0f3dd448adb246ac13a07e422e82dfbf3b40a4433d50c055e8",
-      "mod_time": "2026-12-23T13:48:13Z"
+      "path": "user/vmtest.o",
+      "hash": "83c2eed015fa01ba95049a12d8047711a81b4c92401bd707af7a2fe89e33f2e1",
+      "mod_time": "2026-12-24T12:45:13Z"
     }
   ],
-  "fact_count": 1147,
+  "fact_count": 1149,
   "insight_count": 151,
   "enola_version": "0.4.21",
-  "snapshot_id": "sha256:a99e509f346b24dd1be9a29e1a7ec6576904c2b620a02a06259634375d5f38f9",
+  "snapshot_id": "sha256:f68991080fe54743b3951b9f15f3e662753b6217384a9efc7307ec9a0a147173",
   "git": {
     "ref": "main",
-    "commit": "fe6bb8c1ed057f9c5e998c0da650eff4d9e819de",
+    "commit": "25eaf5d10350ec7544abdab2776e10e6ab8b2b65",
     "dirty": true,
     "remote": "github.com/andreasfrantzias/leitourgikaergasia3"
   },
@@ -1501,7 +1501,7 @@
   "extractor_version": "v270",
   "files_seen": 290,
   "files_parsed": 76,
-  "source_bytes": 320552,
+  "source_bytes": 321676,
   "dirs_skipped": 1,
   "skipped_sample": [
     ".git/ (glob: **/.git/**)"
@@ -1546,9 +1546,9 @@
     ]
   },
   "output_hashes": {
-    "facts.jsonl": "sha256:35e0781bca7322bc33047ea03182f2f31a13c08409315be70ff9589c0bfedfc3",
-    "insights.json": "sha256:a3daa5960090420a0bd4b911e7d5e0451b3f1ca6b65f8ed027e39afeb33caf85",
-    "llm_context.md": "sha256:c4c70e7e697f097b7822f37fc93c2b0fd53c728c98693b804c3ee516846c79b6"
+    "facts.jsonl": "sha256:1ea0145df4462d8793f08b495469656f19cc866803df3b5ac17cfcb3e8e09296",
+    "insights.json": "sha256:677cb7a94ffa8d7549101a2fd033d1aa9cf4921cc96e82105a065b5bd0f16613",
+    "llm_context.md": "sha256:befab456b7c9335bb8b4395f3bf7fd9e864b58822c088e727977c2a37b4c158a"
   },
   "unseen": {
     "files_excluded_by_ignore": 0,
