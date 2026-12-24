@@ -45,9 +45,10 @@ freerange(void *pa_start, void *pa_end)
 {
   char *p;
   p = (char *)PGROUNDUP((uint64)pa_start);
-  for (; p + PGSIZE <= (char *)pa_end; p += PGSIZE)
-  //initialize reference count to 1
-  kref.count[PA2IDX(p)] = 1; 
+  for (; p + PGSIZE <= (char *)pa_end; p += PGSIZE){
+   //initialize reference count to 1
+   kref.count[PA2IDX(p)] = 1; 
+  }
   kfree(p);
 }
 
@@ -69,13 +70,22 @@ kfree(void *pa)
     panic("kfree: freeing a page with non-zero reference count");
   }
   kref.count[PA2IDX(pa)]--;
-  kref.count[PA2IDX(pa)] = 0;
   release(&kref.lock);
   
-  // Page is still in use, do not free it
-  if (kref.count[PA2IDX(pa)] > 0) {
+  int c;
+  acquire(&kref.lock);
+  c = --kref.count[PA2IDX(pa)];
+  release(&kref.lock);
+
+  if (c > 0) {
+    // Page is still in use, do not free it
     return; 
   }
+  
+  // // Page is still in use, do not free it
+  // if (kref.count[PA2IDX(pa)] > 0) {
+  //   return; 
+  // }
   // Fill with junk to catch dangling refs.
   memset(pa, 1, PGSIZE);
   
@@ -101,13 +111,14 @@ kalloc(void)
     kmem.freelist = r->next;
   release(&kmem.lock);
 
-  if (r)
+  if (r){
    acquire(&kref.lock);
    //initialize reference count to 1
    kref.count[PA2IDX(r)] = 1; 
    release(&kref.lock);
 
    memset((char *)r, 5, PGSIZE); // fill with junk
+  }
   return (void *)r;
 }
 
@@ -125,16 +136,14 @@ kfreepages(void)
   return n;
 }
 
-uint64
-krefinc(pagetable_t pagetable)
+void
+krefinc(uint64 pa)
 {
-  // Increment the reference count of the page table.
+  // Increment the reference count of the physical page.
   //(used when sharing page tables between processes)
-  uint64 pa;
   acquire(&kref.lock);
-  pa = (uint64)pagetable;
   kref.count[PA2IDX(pa)]++;
   release(&kref.lock);
 
-  return pa;
+  return;
 }

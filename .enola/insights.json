@@ -3098,8 +3098,8 @@
       {
         "file": "kernel/kalloc.c",
         "symbol": "kernel.krefinc",
-        "detail": "function · unreferenced · kernel/kalloc.c:128",
-        "line": 128,
+        "detail": "function · unreferenced · kernel/kalloc.c:139",
+        "line": 139,
         "fact_id": "506d6ae107462327f166244d42af119a"
       },
       {

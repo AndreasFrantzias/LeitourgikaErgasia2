@@ -60,6 +60,66 @@
     ]
   },
   {
+    "title": "High fan-in symbol: kernel.release (50 dependents)",
+    "source": "god-class",
+    "description": "\"kernel.release\" is depended upon by 50 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "file": "kernel/spinlock.c",
+        "symbol": "kernel.release",
+        "detail": "50 symbols depend on this",
+        "line": 45,
+        "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
+      },
+      {
+        "symbol": "kernel.acquiresleep",
+        "detail": "depends on kernel.release",
+        "fact_id": "bd0531783550e7fcece5172985ce124d"
+      },
+      {
+        "symbol": "kernel.allocpid",
+        "detail": "depends on kernel.release",
+        "fact_id": "878fe047673f786a3bd31ea301516b30"
+      },
+      {
+        "symbol": "kernel.allocproc",
+        "detail": "depends on kernel.release",
+        "fact_id": "87dc667ba3af38b6ed156e654f323054"
+      },
+      {
+        "symbol": "kernel.begin_op",
+        "detail": "depends on kernel.release",
+        "fact_id": "01565ad12c666aef4278d4b29b9aebb1"
+      },
+      {
+        "symbol": "kernel.bget",
+        "detail": "depends on kernel.release",
+        "fact_id": "ebdfd4eee5822a5c9390716528745a8b"
+      },
+      {
+        "symbol": "kernel.bpin",
+        "detail": "depends on kernel.release",
+        "fact_id": "6b4ab390f83b1c311d454cbfd9117836"
+      },
+      {
+        "symbol": "kernel.brelse",
+        "detail": "depends on kernel.release",
+        "fact_id": "257d6a70947a0b4830b3c953df82645d"
+      },
+      {
+        "symbol": "kernel.bunpin",
+        "detail": "depends on kernel.release",
+        "fact_id": "0f8892abb3079f528c41aefee9396b9a"
+      }
+    ],
+    "suggested_actions": [
+      "Split the symbol along distinct responsibilities its callers use",
+      "Introduce narrower interfaces so callers depend only on what they need",
+      "Stabilize its public contract to limit churn for dependents"
+    ]
+  },
+  {
     "title": "High fan-in symbol: user.close (50 dependents)",
     "source": "god-class",
     "description": "\"user.close\" is depended upon by 50 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
@@ -111,66 +171,6 @@
         "symbol": "user.copyin",
         "detail": "depends on user.close",
         "fact_id": "7677c5806db0f4b1ad790152a2b5d4fb"
-      }
-    ],
-    "suggested_actions": [
-      "Split the symbol along distinct responsibilities its callers use",
-      "Introduce narrower interfaces so callers depend only on what they need",
-      "Stabilize its public contract to limit churn for dependents"
-    ]
-  },
-  {
-    "title": "High fan-in symbol: kernel.release (49 dependents)",
-    "source": "god-class",
-    "description": "\"kernel.release\" is depended upon by 49 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.95,
-    "evidence": [
-      {
-        "file": "kernel/spinlock.c",
-        "symbol": "kernel.release",
-        "detail": "49 symbols depend on this",
-        "line": 45,
-        "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
-      },
-      {
-        "symbol": "kernel.acquiresleep",
-        "detail": "depends on kernel.release",
-        "fact_id": "bd0531783550e7fcece5172985ce124d"
-      },
-      {
-        "symbol": "kernel.allocpid",
-        "detail": "depends on kernel.release",
-        "fact_id": "878fe047673f786a3bd31ea301516b30"
-      },
-      {
-        "symbol": "kernel.allocproc",
-        "detail": "depends on kernel.release",
-        "fact_id": "87dc667ba3af38b6ed156e654f323054"
-      },
-      {
-        "symbol": "kernel.begin_op",
-        "detail": "depends on kernel.release",
-        "fact_id": "01565ad12c666aef4278d4b29b9aebb1"
-      },
-      {
-        "symbol": "kernel.bget",
-        "detail": "depends on kernel.release",
-        "fact_id": "ebdfd4eee5822a5c9390716528745a8b"
-      },
-      {
-        "symbol": "kernel.bpin",
-        "detail": "depends on kernel.release",
-        "fact_id": "6b4ab390f83b1c311d454cbfd9117836"
-      },
-      {
-        "symbol": "kernel.brelse",
-        "detail": "depends on kernel.release",
-        "fact_id": "257d6a70947a0b4830b3c953df82645d"
-      },
-      {
-        "symbol": "kernel.bunpin",
-        "detail": "depends on kernel.release",
-        "fact_id": "0f8892abb3079f528c41aefee9396b9a"
       }
     ],
     "suggested_actions": [
@@ -240,15 +240,15 @@
     ]
   },
   {
-    "title": "High fan-in symbol: kernel.acquire (47 dependents)",
+    "title": "High fan-in symbol: kernel.acquire (48 dependents)",
     "source": "god-class",
-    "description": "\"kernel.acquire\" is depended upon by 47 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
+    "description": "\"kernel.acquire\" is depended upon by 48 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
     "confidence": 0.95,
     "evidence": [
       {
         "file": "kernel/spinlock.c",
         "symbol": "kernel.acquire",
-        "detail": "47 symbols depend on this",
+        "detail": "48 symbols depend on this",
         "line": 21,
         "fact_id": "5af876a31048293c8283a7fd3e7c33ff"
       },
@@ -723,7 +723,7 @@
     "title": "High fan-in symbol: user.sbrk (25 dependents)",
     "source": "god-class",
     "description": "\"user.sbrk\" is depended upon by 25 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.95,
+    "confidence": 0.9496358584111088,
     "evidence": [
       {
         "file": "user/ulib.c",
@@ -783,7 +783,7 @@
     "title": "High fan-in symbol: kernel.bread (17 dependents)",
     "source": "god-class",
     "description": "\"kernel.bread\" is depended upon by 17 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.6478700001890959,
+    "confidence": 0.6457523837195539,
     "evidence": [
       {
         "file": "kernel/bio.c",
@@ -843,7 +843,7 @@
     "title": "High fan-in symbol: kernel.brelse (17 dependents)",
     "source": "god-class",
     "description": "\"kernel.brelse\" is depended upon by 17 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.6478700001890959,
+    "confidence": 0.6457523837195539,
     "evidence": [
       {
         "file": "kernel/bio.c",
@@ -903,7 +903,7 @@
     "title": "High fan-in symbol: user.pipe (15 dependents)",
     "source": "god-class",
     "description": "\"user.pipe\" is depended upon by 15 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5716500001668493,
+    "confidence": 0.5697815150466653,
     "evidence": [
       {
         "file": "user/user.h",
@@ -963,7 +963,7 @@
     "title": "High fan-in symbol: user.waitstatus (15 dependents)",
     "source": "god-class",
     "description": "\"user.waitstatus\" is depended upon by 15 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5716500001668493,
+    "confidence": 0.5697815150466653,
     "evidence": [
       {
         "file": "user/testlib.c",
@@ -1023,7 +1023,7 @@
     "title": "High fan-in symbol: user.mkdir (14 dependents)",
     "source": "god-class",
     "description": "\"user.mkdir\" is depended upon by 14 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.533540000155726,
+    "confidence": 0.5317960807102209,
     "evidence": [
       {
         "file": "user/user.h",
@@ -1080,15 +1080,15 @@
     ]
   },
   {
-    "title": "Call-graph hotspot: kernel.acquire (fan-in 47, fan-out 6)",
+    "title": "Call-graph hotspot: kernel.acquire (fan-in 48, fan-out 6)",
     "source": "hotspots",
-    "description": "\"kernel.acquire\" is a pinch point: 47 symbols call into it and it calls out to 6 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
+    "description": "\"kernel.acquire\" is a pinch point: 48 symbols call into it and it calls out to 6 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
     "confidence": 0.7,
     "evidence": [
       {
         "file": "kernel/spinlock.c",
         "symbol": "kernel.acquire",
-        "detail": "fan-in 47 × fan-out 6 = score 282",
+        "detail": "fan-in 48 × fan-out 6 = score 288",
         "line": 21,
         "fact_id": "5af876a31048293c8283a7fd3e7c33ff"
       },
@@ -1149,15 +1149,15 @@
     ]
   },
   {
-    "title": "Call-graph hotspot: kernel.release (fan-in 49, fan-out 5)",
+    "title": "Call-graph hotspot: kernel.release (fan-in 50, fan-out 5)",
     "source": "hotspots",
-    "description": "\"kernel.release\" is a pinch point: 49 symbols call into it and it calls out to 5 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
+    "description": "\"kernel.release\" is a pinch point: 50 symbols call into it and it calls out to 5 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
     "confidence": 0.7,
     "evidence": [
       {
         "file": "kernel/spinlock.c",
         "symbol": "kernel.release",
-        "detail": "fan-in 49 × fan-out 5 = score 245",
+        "detail": "fan-in 50 × fan-out 5 = score 250",
         "line": 45,
         "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
       },
@@ -2630,29 +2630,6 @@
     ]
   },
   {
-    "title": "Dead code candidate: function kernel.krefinc",
-    "source": "dead-code",
-    "description": "function \"kernel.krefinc\" is isolated — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
-    "confidence": 0.8,
-    "evidence": [
-      {
-        "file": "kernel/kalloc.c",
-        "symbol": "kernel.krefinc",
-        "detail": "function · isolated · kernel/kalloc.c:110",
-        "line": 110,
-        "fact_id": "506d6ae107462327f166244d42af119a"
-      },
-      {
-        "symbol": "kernel.krefinc",
-        "detail": "exported — may be used outside this snapshot; verify before removal",
-        "fact_id": "506d6ae107462327f166244d42af119a"
-      }
-    ],
-    "suggested_actions": [
-      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
-    ]
-  },
-  {
     "title": "Dead code candidate: function kernel.memcmp",
     "source": "dead-code",
     "description": "function \"kernel.memcmp\" is isolated — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
@@ -3106,6 +3083,29 @@
         "symbol": "kernel.kerneltrap",
         "detail": "exported — may be used outside this snapshot; verify before removal",
         "fact_id": "80bbed5d2b0c8dfa1578dab5f13891a3"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm no dynamic/reflective or out-of-snapshot callers, then remove the symbol"
+    ]
+  },
+  {
+    "title": "Dead code candidate: function kernel.krefinc",
+    "source": "dead-code",
+    "description": "function \"kernel.krefinc\" is unreferenced — nothing in the snapshot graph references it (high confidence). References are matched by short name and biased conservative, so verify against dynamic/reflective dispatch and consumers outside the snapshot before removing.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "kernel/kalloc.c",
+        "symbol": "kernel.krefinc",
+        "detail": "function · unreferenced · kernel/kalloc.c:128",
+        "line": 128,
+        "fact_id": "506d6ae107462327f166244d42af119a"
+      },
+      {
+        "symbol": "kernel.krefinc",
+        "detail": "exported — may be used outside this snapshot; verify before removal",
+        "fact_id": "506d6ae107462327f166244d42af119a"
       }
     ],
     "suggested_actions": [
