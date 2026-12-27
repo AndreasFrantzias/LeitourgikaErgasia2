@@ -58,7 +58,7 @@ sys_sbrk(void)
     // memory, vmfault() will allocate it.
     if (addr + n < addr)
       return -1;
-    if (addr + n > TRAPFRAME)
+    if (addr + n > SHMBASE)
       return -1;
     myproc()->sz += n;
   }
@@ -146,4 +146,35 @@ sys_pgdump(void)
 {
   pgdump(myproc()->pagetable);
   return 0;
+}
+
+//shared memory system calls
+uint64
+sys_shmget(void)
+{
+  int key, npages;
+
+  //get arguments
+  argint(0, &key);
+  //get number of pages
+  argint(1, &npages);
+  return shmget(key, npages);
+}
+
+uint64
+sys_shmat(void)
+{
+  int id;
+
+  argint(0, &id);
+  return shmat(id);
+}
+
+uint64
+sys_shmdt(void)
+{
+  uint64 addr;
+
+  argaddr(0, &addr);
+  return shmdt(addr);
 }

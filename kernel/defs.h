@@ -178,6 +178,14 @@ void            pgdump(pagetable_t);
 uint64          uvmresident(pagetable_t);
 int             cowfault(pagetable_t, uint64); //exercise 3
 
+// shm.c
+void            shminit(void);
+int             shmget(int, int);
+uint64          shmat(int);
+int             shmdt(uint64);
+void            shmdetachall(struct proc *, pagetable_t);
+int             shmfork(struct proc *, struct proc *);
+
 // plic.c
 void            plicinit(void);
 void            plicinithart(void);

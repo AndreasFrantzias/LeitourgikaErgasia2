@@ -569,7 +569,7 @@ cowfault(pagetable_t pagetable, uint64 va)
   //
   if(krefget(pa) == 1) {
     *pte = PA2PTE(pa) | flags; //only user so make it  writable
-    return 0; //success
+    return 0; 
   }
 
   char *mem = kalloc();

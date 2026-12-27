@@ -106,6 +106,9 @@ extern uint64 sys_sync(void);
 extern uint64 sys_systrace(void);
 extern uint64 sys_memstat(void);
 extern uint64 sys_pgdump(void);
+extern uint64 sys_shmget(void);
+extern uint64 sys_shmat(void);
+extern uint64 sys_shmdt(void);
 
 // An array mapping syscall numbers from syscall.h
 // to the function that handles the system call.
@@ -136,6 +139,9 @@ static uint64 (*syscalls[])(void) = {
   [SYS_systrace] = sys_systrace,
   [SYS_memstat] = sys_memstat,
   [SYS_pgdump]  = sys_pgdump,
+  [SYS_shmget]  = sys_shmget,
+  [SYS_shmat]   = sys_shmat,
+  [SYS_shmdt]   = sys_shmdt,
   // clang-format on
 };
 

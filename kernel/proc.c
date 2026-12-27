@@ -158,8 +158,10 @@ freeproc(struct proc *p)
   if (p->trapframe)
     kfree((void *)p->trapframe);
   p->trapframe = 0;
-  if (p->pagetable)
+  if (p->pagetable) {
+    shmdetachall(p, p->pagetable); // shm pages are above p->sz
     proc_freepagetable(p->pagetable, p->sz);
+  }
   p->pagetable = 0;
   p->sz = 0;
   p->pid = 0;
@@ -242,7 +244,7 @@ growproc(int n)
 
   sz = p->sz;
   if (n > 0) {
-    if (sz + n > TRAPFRAME) {
+    if (sz + n > SHMBASE) {
       return -1;
     }
     if ((sz = uvmalloc(p->pagetable, sz, sz + n, PTE_W)) == 0) {
@@ -276,6 +278,13 @@ kfork(void)
     return -1;
   }
   np->sz = p->sz;
+
+  // Child shares the parent's shm segments, at the same slots.
+  if (shmfork(p, np) < 0) {
+    freeproc(np);
+    release(&np->lock);
+    return -1;
+  }
 
   // Child inherits the systrace mask.
   np->tracemask = p->tracemask;
@@ -348,6 +357,9 @@ kexit(int status)
   iput(p->cwd);
   end_op();
   p->cwd = 0;
+
+  // Detach shared memory segments.
+  shmdetachall(p, p->pagetable);
 
   acquire(&wait_lock);
 

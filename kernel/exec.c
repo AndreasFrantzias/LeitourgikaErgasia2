@@ -130,6 +130,7 @@ kexec(char *path, char **argv)
   safestrcpy(p->name, last, sizeof(p->name));
 
   // Commit to the user image.
+  shmdetachall(p, p->pagetable); // old image's shm segments
   oldpagetable = p->pagetable;
   p->pagetable = pagetable;
   p->sz = sz;

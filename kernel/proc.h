@@ -102,4 +102,5 @@ struct proc {
   struct inode *cwd;           // Current directory
   char name[16];               // Process name (debugging)
   int tracemask;               // Syscalls traced by systrace (bit n = syscall n)
+  int shm[NSHMPROC];           // Attached shm segment id + 1 per slot, 0 = free
 };

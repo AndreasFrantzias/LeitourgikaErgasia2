@@ -1,14 +1,14 @@
 {
-  "snapshot_id": "sha256:0efc248f002ed0e258bb0b73ba0e3a2653ac139135d5cab3b28da826923d3db4",
+  "snapshot_id": "sha256:a327e2b2e25c519a89d9d4c692854f4fbaafce2d75a625bd30172310c2d4414e",
   "format_version": 1,
   "enola_version": "0.4.21",
   "extractor_version": "v270",
-  "generated_at": "2026-12-24T12:13:59Z",
-  "duration": "262.032551ms",
+  "generated_at": "2026-12-27T14:31:43Z",
+  "duration": "245.054952ms",
   "repo_path": "/home/frant/Leitourgika2",
   "git": {
     "ref": "main",
-    "commit": "25eaf5d10350ec7544abdab2776e10e6ab8b2b65",
+    "commit": "ddf47bd15e281d14258b0a8801d36ad82ae343b3",
     "dirty": true,
     "remote": "github.com/andreasfrantzias/leitourgikaergasia3"
   },
@@ -47,22 +47,22 @@
   "config_hash": "sha256:73d78ea79f51e19979d4c7d00bd9463ae684ebcb909116abad86675323c32c05",
   "ignore_glob_hash": "sha256:7523cc6397a498e151125a682d28fbf6df20c6f51f6dfaf18fd8f5239a20d2d8",
   "output_hashes": {
-    "facts.jsonl": "sha256:74dd5dda08c2fa5c93ae3e5c6672738eb4639dbe45fd949a23a298fc27a87d9c",
-    "insights.json": "sha256:f6ee46a4423d105d3f6ed59303429d6f616890b043ff643c9546f84c9f9f811f",
-    "llm_context.md": "sha256:68b079cf625873c697ef365b022e56dcc02b4c3a00be29bc4f5810fa8a40f9d5"
+    "facts.jsonl": "sha256:c42a4262b8c9a900b474ad02ea89230ec9479071cdf3cffbdc28c70e35cf5299",
+    "insights.json": "sha256:d96f2a4da11ee2b31533e93e23c3b0af30c7eebfae1ecb256b3736b6e391abe7",
+    "llm_context.md": "sha256:8a709422b7ea9a808cbc9de71a202cf1bcc8f4441303e68fe49c05a6c78c935d"
   },
-  "fact_count": 1147,
-  "insight_count": 151,
+  "fact_count": 1175,
+  "insight_count": 153,
   "quality": {
     "files_seen": 290,
-    "files_parsed": 76,
+    "files_parsed": 77,
     "files_skipped": 0,
     "dirs_skipped": 1,
     "skipped_sample": [
       ".git/ (glob: **/.git/**)"
     ],
     "parse_errors": 0,
-    "heuristic_insights": 151,
+    "heuristic_insights": 153,
     "coverage": {
       "services_total": 0,
       "coverage_gaps": 0,
@@ -71,7 +71,7 @@
     },
     "census": {
       "files_walked": 290,
-      "parsed": 76,
+      "parsed": 77,
       "excluded_by_ignore": 0,
       "excluded_by_kind": 208,
       "excluded_kinds": {
@@ -92,11 +92,11 @@
         ".tmpl-riscv": 1,
         ".yml": 1
       },
-      "skipped_with_cause": 6,
+      "skipped_with_cause": 5,
       "top_skip_causes": [
         {
           "cause": "claimed by cpp, no facts emitted",
-          "count": 6
+          "count": 5
         }
       ]
     }

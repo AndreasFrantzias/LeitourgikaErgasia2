@@ -1,5 +1,65 @@
 [
   {
+    "title": "High fan-in symbol: kernel.release (55 dependents)",
+    "source": "god-class",
+    "description": "\"kernel.release\" is depended upon by 55 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "file": "kernel/spinlock.c",
+        "symbol": "kernel.release",
+        "detail": "55 symbols depend on this",
+        "line": 45,
+        "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
+      },
+      {
+        "symbol": "kernel.acquiresleep",
+        "detail": "depends on kernel.release",
+        "fact_id": "bd0531783550e7fcece5172985ce124d"
+      },
+      {
+        "symbol": "kernel.allocpid",
+        "detail": "depends on kernel.release",
+        "fact_id": "878fe047673f786a3bd31ea301516b30"
+      },
+      {
+        "symbol": "kernel.allocproc",
+        "detail": "depends on kernel.release",
+        "fact_id": "87dc667ba3af38b6ed156e654f323054"
+      },
+      {
+        "symbol": "kernel.begin_op",
+        "detail": "depends on kernel.release",
+        "fact_id": "01565ad12c666aef4278d4b29b9aebb1"
+      },
+      {
+        "symbol": "kernel.bget",
+        "detail": "depends on kernel.release",
+        "fact_id": "ebdfd4eee5822a5c9390716528745a8b"
+      },
+      {
+        "symbol": "kernel.bpin",
+        "detail": "depends on kernel.release",
+        "fact_id": "6b4ab390f83b1c311d454cbfd9117836"
+      },
+      {
+        "symbol": "kernel.brelse",
+        "detail": "depends on kernel.release",
+        "fact_id": "257d6a70947a0b4830b3c953df82645d"
+      },
+      {
+        "symbol": "kernel.bunpin",
+        "detail": "depends on kernel.release",
+        "fact_id": "0f8892abb3079f528c41aefee9396b9a"
+      }
+    ],
+    "suggested_actions": [
+      "Split the symbol along distinct responsibilities its callers use",
+      "Introduce narrower interfaces so callers depend only on what they need",
+      "Stabilize its public contract to limit churn for dependents"
+    ]
+  },
+  {
     "title": "High fan-in symbol: user.fork (54 dependents)",
     "source": "god-class",
     "description": "\"user.fork\" is depended upon by 54 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
@@ -60,56 +120,56 @@
     ]
   },
   {
-    "title": "High fan-in symbol: kernel.release (51 dependents)",
+    "title": "High fan-in symbol: kernel.acquire (53 dependents)",
     "source": "god-class",
-    "description": "\"kernel.release\" is depended upon by 51 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
+    "description": "\"kernel.acquire\" is depended upon by 53 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
     "confidence": 0.95,
     "evidence": [
       {
         "file": "kernel/spinlock.c",
-        "symbol": "kernel.release",
-        "detail": "51 symbols depend on this",
-        "line": 45,
-        "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
+        "symbol": "kernel.acquire",
+        "detail": "53 symbols depend on this",
+        "line": 21,
+        "fact_id": "5af876a31048293c8283a7fd3e7c33ff"
       },
       {
         "symbol": "kernel.acquiresleep",
-        "detail": "depends on kernel.release",
+        "detail": "depends on kernel.acquire",
         "fact_id": "bd0531783550e7fcece5172985ce124d"
       },
       {
         "symbol": "kernel.allocpid",
-        "detail": "depends on kernel.release",
+        "detail": "depends on kernel.acquire",
         "fact_id": "878fe047673f786a3bd31ea301516b30"
       },
       {
         "symbol": "kernel.allocproc",
-        "detail": "depends on kernel.release",
+        "detail": "depends on kernel.acquire",
         "fact_id": "87dc667ba3af38b6ed156e654f323054"
       },
       {
         "symbol": "kernel.begin_op",
-        "detail": "depends on kernel.release",
+        "detail": "depends on kernel.acquire",
         "fact_id": "01565ad12c666aef4278d4b29b9aebb1"
       },
       {
         "symbol": "kernel.bget",
-        "detail": "depends on kernel.release",
+        "detail": "depends on kernel.acquire",
         "fact_id": "ebdfd4eee5822a5c9390716528745a8b"
       },
       {
         "symbol": "kernel.bpin",
-        "detail": "depends on kernel.release",
+        "detail": "depends on kernel.acquire",
         "fact_id": "6b4ab390f83b1c311d454cbfd9117836"
       },
       {
         "symbol": "kernel.brelse",
-        "detail": "depends on kernel.release",
+        "detail": "depends on kernel.acquire",
         "fact_id": "257d6a70947a0b4830b3c953df82645d"
       },
       {
         "symbol": "kernel.bunpin",
-        "detail": "depends on kernel.release",
+        "detail": "depends on kernel.acquire",
         "fact_id": "0f8892abb3079f528c41aefee9396b9a"
       }
     ],
@@ -171,66 +231,6 @@
         "symbol": "user.copyin",
         "detail": "depends on user.close",
         "fact_id": "7677c5806db0f4b1ad790152a2b5d4fb"
-      }
-    ],
-    "suggested_actions": [
-      "Split the symbol along distinct responsibilities its callers use",
-      "Introduce narrower interfaces so callers depend only on what they need",
-      "Stabilize its public contract to limit churn for dependents"
-    ]
-  },
-  {
-    "title": "High fan-in symbol: kernel.acquire (49 dependents)",
-    "source": "god-class",
-    "description": "\"kernel.acquire\" is depended upon by 49 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.95,
-    "evidence": [
-      {
-        "file": "kernel/spinlock.c",
-        "symbol": "kernel.acquire",
-        "detail": "49 symbols depend on this",
-        "line": 21,
-        "fact_id": "5af876a31048293c8283a7fd3e7c33ff"
-      },
-      {
-        "symbol": "kernel.acquiresleep",
-        "detail": "depends on kernel.acquire",
-        "fact_id": "bd0531783550e7fcece5172985ce124d"
-      },
-      {
-        "symbol": "kernel.allocpid",
-        "detail": "depends on kernel.acquire",
-        "fact_id": "878fe047673f786a3bd31ea301516b30"
-      },
-      {
-        "symbol": "kernel.allocproc",
-        "detail": "depends on kernel.acquire",
-        "fact_id": "87dc667ba3af38b6ed156e654f323054"
-      },
-      {
-        "symbol": "kernel.begin_op",
-        "detail": "depends on kernel.acquire",
-        "fact_id": "01565ad12c666aef4278d4b29b9aebb1"
-      },
-      {
-        "symbol": "kernel.bget",
-        "detail": "depends on kernel.acquire",
-        "fact_id": "ebdfd4eee5822a5c9390716528745a8b"
-      },
-      {
-        "symbol": "kernel.bpin",
-        "detail": "depends on kernel.acquire",
-        "fact_id": "6b4ab390f83b1c311d454cbfd9117836"
-      },
-      {
-        "symbol": "kernel.brelse",
-        "detail": "depends on kernel.acquire",
-        "fact_id": "257d6a70947a0b4830b3c953df82645d"
-      },
-      {
-        "symbol": "kernel.bunpin",
-        "detail": "depends on kernel.acquire",
-        "fact_id": "0f8892abb3079f528c41aefee9396b9a"
       }
     ],
     "suggested_actions": [
@@ -480,6 +480,66 @@
     ]
   },
   {
+    "title": "High fan-in symbol: kernel.myproc (39 dependents)",
+    "source": "god-class",
+    "description": "\"kernel.myproc\" is depended upon by 39 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "file": "kernel/proc.c",
+        "symbol": "kernel.myproc",
+        "detail": "39 symbols depend on this",
+        "line": 82,
+        "fact_id": "3ff2efd4983ca5b0387ce49975e7767c"
+      },
+      {
+        "symbol": "kernel.acquiresleep",
+        "detail": "depends on kernel.myproc",
+        "fact_id": "bd0531783550e7fcece5172985ce124d"
+      },
+      {
+        "symbol": "kernel.argfd",
+        "detail": "depends on kernel.myproc",
+        "fact_id": "59f73f0989f7070209692e304b68a2eb"
+      },
+      {
+        "symbol": "kernel.argraw",
+        "detail": "depends on kernel.myproc",
+        "fact_id": "0767bccb18d3f558680d5efd5f4aabb9"
+      },
+      {
+        "symbol": "kernel.consoleread",
+        "detail": "depends on kernel.myproc",
+        "fact_id": "3728813d5bd580ec5b1dcea70c180930"
+      },
+      {
+        "symbol": "kernel.either_copyin",
+        "detail": "depends on kernel.myproc",
+        "fact_id": "dc35d5b2a947f8f3cdf7906670289cf0"
+      },
+      {
+        "symbol": "kernel.either_copyout",
+        "detail": "depends on kernel.myproc",
+        "fact_id": "2aa415442e002157192db3215a1ff038"
+      },
+      {
+        "symbol": "kernel.fdalloc",
+        "detail": "depends on kernel.myproc",
+        "fact_id": "8d837a5b479510307e3ab3a108f8541c"
+      },
+      {
+        "symbol": "kernel.fetchaddr",
+        "detail": "depends on kernel.myproc",
+        "fact_id": "0d07d65d45b2337f4016cf6ebd380155"
+      }
+    ],
+    "suggested_actions": [
+      "Split the symbol along distinct responsibilities its callers use",
+      "Introduce narrower interfaces so callers depend only on what they need",
+      "Stabilize its public contract to limit churn for dependents"
+    ]
+  },
+  {
     "title": "High fan-in symbol: user.write (39 dependents)",
     "source": "god-class",
     "description": "\"user.write\" is depended upon by 39 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
@@ -531,66 +591,6 @@
         "symbol": "user.cow_copyout_oom",
         "detail": "depends on user.write",
         "fact_id": "b7247db1adfcdb83c46145bbbb680dd4"
-      }
-    ],
-    "suggested_actions": [
-      "Split the symbol along distinct responsibilities its callers use",
-      "Introduce narrower interfaces so callers depend only on what they need",
-      "Stabilize its public contract to limit churn for dependents"
-    ]
-  },
-  {
-    "title": "High fan-in symbol: kernel.myproc (37 dependents)",
-    "source": "god-class",
-    "description": "\"kernel.myproc\" is depended upon by 37 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.95,
-    "evidence": [
-      {
-        "file": "kernel/proc.c",
-        "symbol": "kernel.myproc",
-        "detail": "37 symbols depend on this",
-        "line": 82,
-        "fact_id": "3ff2efd4983ca5b0387ce49975e7767c"
-      },
-      {
-        "symbol": "kernel.acquiresleep",
-        "detail": "depends on kernel.myproc",
-        "fact_id": "bd0531783550e7fcece5172985ce124d"
-      },
-      {
-        "symbol": "kernel.argfd",
-        "detail": "depends on kernel.myproc",
-        "fact_id": "59f73f0989f7070209692e304b68a2eb"
-      },
-      {
-        "symbol": "kernel.argraw",
-        "detail": "depends on kernel.myproc",
-        "fact_id": "0767bccb18d3f558680d5efd5f4aabb9"
-      },
-      {
-        "symbol": "kernel.consoleread",
-        "detail": "depends on kernel.myproc",
-        "fact_id": "3728813d5bd580ec5b1dcea70c180930"
-      },
-      {
-        "symbol": "kernel.either_copyin",
-        "detail": "depends on kernel.myproc",
-        "fact_id": "dc35d5b2a947f8f3cdf7906670289cf0"
-      },
-      {
-        "symbol": "kernel.either_copyout",
-        "detail": "depends on kernel.myproc",
-        "fact_id": "2aa415442e002157192db3215a1ff038"
-      },
-      {
-        "symbol": "kernel.fdalloc",
-        "detail": "depends on kernel.myproc",
-        "fact_id": "8d837a5b479510307e3ab3a108f8541c"
-      },
-      {
-        "symbol": "kernel.fetchaddr",
-        "detail": "depends on kernel.myproc",
-        "fact_id": "0d07d65d45b2337f4016cf6ebd380155"
       }
     ],
     "suggested_actions": [
@@ -723,7 +723,7 @@
     "title": "High fan-in symbol: user.sbrk (25 dependents)",
     "source": "god-class",
     "description": "\"user.sbrk\" is depended upon by 25 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.9472354808874277,
+    "confidence": 0.9389964831710258,
     "evidence": [
       {
         "file": "user/ulib.c",
@@ -783,7 +783,7 @@
     "title": "High fan-in symbol: kernel.bread (17 dependents)",
     "source": "god-class",
     "description": "\"kernel.bread\" is depended upon by 17 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.6441201270034508,
+    "confidence": 0.6385176085562976,
     "evidence": [
       {
         "file": "kernel/bio.c",
@@ -843,7 +843,7 @@
     "title": "High fan-in symbol: kernel.brelse (17 dependents)",
     "source": "god-class",
     "description": "\"kernel.brelse\" is depended upon by 17 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.6441201270034508,
+    "confidence": 0.6385176085562976,
     "evidence": [
       {
         "file": "kernel/bio.c",
@@ -903,7 +903,7 @@
     "title": "High fan-in symbol: user.pipe (15 dependents)",
     "source": "god-class",
     "description": "\"user.pipe\" is depended upon by 15 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5683412885324566,
+    "confidence": 0.5633978899026155,
     "evidence": [
       {
         "file": "user/user.h",
@@ -963,7 +963,7 @@
     "title": "High fan-in symbol: user.waitstatus (15 dependents)",
     "source": "god-class",
     "description": "\"user.waitstatus\" is depended upon by 15 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5683412885324566,
+    "confidence": 0.5633978899026155,
     "evidence": [
       {
         "file": "user/testlib.c",
@@ -1020,10 +1020,70 @@
     ]
   },
   {
+    "title": "High fan-in symbol: kernel.initlock (14 dependents)",
+    "source": "god-class",
+    "description": "\"kernel.initlock\" is depended upon by 14 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
+    "confidence": 0.5258380305757745,
+    "evidence": [
+      {
+        "file": "kernel/spinlock.c",
+        "symbol": "kernel.initlock",
+        "detail": "14 symbols depend on this",
+        "line": 11,
+        "fact_id": "2e7945d307a1e12ebe389e6e64264832"
+      },
+      {
+        "symbol": "kernel.binit",
+        "detail": "depends on kernel.initlock",
+        "fact_id": "01550c5e26c73361656b9ff6b846c16a"
+      },
+      {
+        "symbol": "kernel.consoleinit",
+        "detail": "depends on kernel.initlock",
+        "fact_id": "c59e4d7770aa6e8c9e94bc7edbd0fb71"
+      },
+      {
+        "symbol": "kernel.fileinit",
+        "detail": "depends on kernel.initlock",
+        "fact_id": "1dad1e8fd8c14241d8ea58402da4f192"
+      },
+      {
+        "symbol": "kernel.iinit",
+        "detail": "depends on kernel.initlock",
+        "fact_id": "83c4f367b4d26c94e7d1806f76899bd3"
+      },
+      {
+        "symbol": "kernel.initlog",
+        "detail": "depends on kernel.initlock",
+        "fact_id": "e58c57b2b7aa776260af02fee0a195f0"
+      },
+      {
+        "symbol": "kernel.initsleeplock",
+        "detail": "depends on kernel.initlock",
+        "fact_id": "86c89ca17b5859f648867c15393d5a54"
+      },
+      {
+        "symbol": "kernel.kinit",
+        "detail": "depends on kernel.initlock",
+        "fact_id": "4349cf579fe82f019b41c4b8d3cabfa2"
+      },
+      {
+        "symbol": "kernel.pipealloc",
+        "detail": "depends on kernel.initlock",
+        "fact_id": "eab72beceb70adcc7de18a763f497e73"
+      }
+    ],
+    "suggested_actions": [
+      "Split the symbol along distinct responsibilities its callers use",
+      "Introduce narrower interfaces so callers depend only on what they need",
+      "Stabilize its public contract to limit churn for dependents"
+    ]
+  },
+  {
     "title": "High fan-in symbol: user.mkdir (14 dependents)",
     "source": "god-class",
     "description": "\"user.mkdir\" is depended upon by 14 other symbols — well above the repo average. High fan-in concentrates change risk: edits here ripple across many call sites, and it often indicates a missing or overly broad abstraction.",
-    "confidence": 0.5304518692969595,
+    "confidence": 0.5258380305757745,
     "evidence": [
       {
         "file": "user/user.h",
@@ -1080,15 +1140,15 @@
     ]
   },
   {
-    "title": "Call-graph hotspot: kernel.acquire (fan-in 49, fan-out 6)",
+    "title": "Call-graph hotspot: kernel.acquire (fan-in 53, fan-out 6)",
     "source": "hotspots",
-    "description": "\"kernel.acquire\" is a pinch point: 49 symbols call into it and it calls out to 6 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
+    "description": "\"kernel.acquire\" is a pinch point: 53 symbols call into it and it calls out to 6 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
     "confidence": 0.7,
     "evidence": [
       {
         "file": "kernel/spinlock.c",
         "symbol": "kernel.acquire",
-        "detail": "fan-in 49 × fan-out 6 = score 294",
+        "detail": "fan-in 53 × fan-out 6 = score 318",
         "line": 21,
         "fact_id": "5af876a31048293c8283a7fd3e7c33ff"
       },
@@ -1149,15 +1209,15 @@
     ]
   },
   {
-    "title": "Call-graph hotspot: kernel.release (fan-in 51, fan-out 5)",
+    "title": "Call-graph hotspot: kernel.release (fan-in 55, fan-out 5)",
     "source": "hotspots",
-    "description": "\"kernel.release\" is a pinch point: 51 symbols call into it and it calls out to 5 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
+    "description": "\"kernel.release\" is a pinch point: 55 symbols call into it and it calls out to 5 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
     "confidence": 0.7,
     "evidence": [
       {
         "file": "kernel/spinlock.c",
         "symbol": "kernel.release",
-        "detail": "fan-in 51 × fan-out 5 = score 255",
+        "detail": "fan-in 55 × fan-out 5 = score 275",
         "line": 45,
         "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
       },
@@ -1218,15 +1278,15 @@
     ]
   },
   {
-    "title": "Call-graph hotspot: kernel.myproc (fan-in 37, fan-out 4)",
+    "title": "Call-graph hotspot: kernel.myproc (fan-in 39, fan-out 4)",
     "source": "hotspots",
-    "description": "\"kernel.myproc\" is a pinch point: 37 symbols call into it and it calls out to 4 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
+    "description": "\"kernel.myproc\" is a pinch point: 39 symbols call into it and it calls out to 4 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
     "confidence": 0.7,
     "evidence": [
       {
         "file": "kernel/proc.c",
         "symbol": "kernel.myproc",
-        "detail": "fan-in 37 × fan-out 4 = score 148",
+        "detail": "fan-in 39 × fan-out 4 = score 156",
         "line": 82,
         "fact_id": "3ff2efd4983ca5b0387ce49975e7767c"
       },
@@ -1772,7 +1832,7 @@
         "file": "kernel/proc.c",
         "symbol": "kernel.sleep",
         "detail": "fan-in 10 × fan-out 5 = score 50",
-        "line": 566,
+        "line": 578,
         "fact_id": "ffdb4656a115139fd0ab25186ed7597a"
       },
       {
@@ -1842,7 +1902,7 @@
         "file": "kernel/proc.c",
         "symbol": "kernel.sleep_prepare",
         "detail": "fan-in 10 × fan-out 5 = score 50",
-        "line": 551,
+        "line": 563,
         "fact_id": "76fbbb92fe6e4085ae0766fe3d4b228d"
       },
       {
@@ -1893,6 +1953,71 @@
       {
         "symbol": "kernel.release",
         "detail": "called by kernel.sleep_prepare",
+        "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
+      }
+    ],
+    "suggested_actions": [
+      "Add focused tests around this chokepoint before refactoring",
+      "Consider decomposing it so call paths don't all funnel through one symbol",
+      "Verify it isn't doing orchestration that belongs in callers"
+    ]
+  },
+  {
+    "title": "Call-graph hotspot: kernel.kfree (fan-in 12, fan-out 4)",
+    "source": "hotspots",
+    "description": "\"kernel.kfree\" is a pinch point: 12 symbols call into it and it calls out to 4 others, so a large share of call chains pass through it (degree-centrality proxy for betweenness). Such chokepoints are high-risk to change and high-value to test.",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "file": "kernel/kalloc.c",
+        "symbol": "kernel.kfree",
+        "detail": "fan-in 12 × fan-out 4 = score 48",
+        "line": 59,
+        "fact_id": "84cf79ceb3fccd622f60b53440851899"
+      },
+      {
+        "symbol": "kernel.cowfault",
+        "detail": "calls into kernel.kfree",
+        "fact_id": "998a8090a5c699dd777d954cd77b43cd"
+      },
+      {
+        "symbol": "kernel.freeproc",
+        "detail": "calls into kernel.kfree",
+        "fact_id": "778716aeebb96e05ad20f647060eee3e"
+      },
+      {
+        "symbol": "kernel.freerange",
+        "detail": "calls into kernel.kfree",
+        "fact_id": "4b88851f5489ff44e427c0fe0da7284f"
+      },
+      {
+        "symbol": "kernel.freewalk",
+        "detail": "calls into kernel.kfree",
+        "fact_id": "e3d358ad5a7815459cc086857ed71120"
+      },
+      {
+        "symbol": "kernel.pipealloc",
+        "detail": "calls into kernel.kfree",
+        "fact_id": "eab72beceb70adcc7de18a763f497e73"
+      },
+      {
+        "symbol": "kernel",
+        "detail": "called by kernel.kfree",
+        "fact_id": "33d06096c2d4cc93fceed2e438569a3e"
+      },
+      {
+        "symbol": "kernel.acquire",
+        "detail": "called by kernel.kfree",
+        "fact_id": "5af876a31048293c8283a7fd3e7c33ff"
+      },
+      {
+        "symbol": "kernel.panic",
+        "detail": "called by kernel.kfree",
+        "fact_id": "923cbc4c09b4bc263782f8f773fcae46"
+      },
+      {
+        "symbol": "kernel.release",
+        "detail": "called by kernel.kfree",
         "fact_id": "616bd4e9a489ad502a753b7dea52d73a"
       }
     ],
@@ -2418,7 +2543,7 @@
     "evidence": [
       {
         "fact": "kernel",
-        "detail": "Ca=2 Ce=0 N=27 I=0.00 A=0.00 D=1.00",
+        "detail": "Ca=2 Ce=0 N=28 I=0.00 A=0.00 D=1.00",
         "fact_id": "33d06096c2d4cc93fceed2e438569a3e"
       }
     ],
@@ -3052,8 +3177,8 @@
       {
         "file": "kernel/proc.c",
         "symbol": "kernel.forkret",
-        "detail": "function · unreferenced · kernel/proc.c:517",
-        "line": 517,
+        "detail": "function · unreferenced · kernel/proc.c:529",
+        "line": 529,
         "fact_id": "b460b07dd4616644b2dbb355313470ff"
       },
       {
@@ -3527,9 +3652,9 @@
     ]
   },
   {
-    "title": "Additional dead-code candidates: 72 more (see find_orphans)",
+    "title": "Additional dead-code candidates: 73 more (see find_orphans)",
     "source": "dead-code",
-    "description": "14 further high/medium-confidence orphan(s) were omitted from individual insights and 58 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
+    "description": "15 further high/medium-confidence orphan(s) were omitted from individual insights and 58 low-confidence orphan(s) (methods/types/consts/vars — usage not edge-tracked) were not surfaced individually. Use the find_orphans tool (output_mode=full) for the complete list.",
     "confidence": 0.4,
     "evidence": null,
     "suggested_actions": [
@@ -3927,7 +4052,7 @@
         "file": "kernel/proc.c",
         "symbol": "kernel.procdump",
         "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n³).",
-        "line": 681,
+        "line": 693,
         "fact_id": "afa4072286803cd3787d84036917782b"
       },
       {
@@ -3951,13 +4076,42 @@
         "file": "kernel/proc.c",
         "symbol": "kernel.reparent",
         "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n³).",
-        "line": 314,
+        "line": 323,
         "fact_id": "ad1ae85e238c24754d0ad2d456be5472"
       },
       {
         "symbol": "kernel.reparent",
         "detail": "kernel.wakeup (loop_depth=1)",
         "fact_id": "ad1ae85e238c24754d0ad2d456be5472"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (compounded, O(n³)): kernel.shmfork",
+    "source": "performance",
+    "description": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n³). Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "file": "kernel/shm.c",
+        "symbol": "kernel.shmfork",
+        "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n³).",
+        "line": 171,
+        "fact_id": "ef36cd17a1e2da7d6fcc9604e7289ae9"
+      },
+      {
+        "symbol": "kernel.shmfork",
+        "detail": "kernel.acquire (loop_depth=1)",
+        "fact_id": "ef36cd17a1e2da7d6fcc9604e7289ae9"
+      },
+      {
+        "symbol": "kernel.shmfork",
+        "detail": "kernel.shmmap (loop_depth=1)",
+        "fact_id": "ef36cd17a1e2da7d6fcc9604e7289ae9"
       }
     ],
     "suggested_actions": [
@@ -4324,6 +4478,30 @@
         "symbol": "kernel.copyinstr",
         "detail": "loop_depth=2, loop_count=2, cyclomatic=9",
         "fact_id": "0d37dedeae37f1df639434b3610adff3"
+      }
+    ],
+    "suggested_actions": [
+      "Confirm the hot path with a profiler or benchmark before optimizing",
+      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
+    ]
+  },
+  {
+    "title": "Performance risk (nested-loop, O(n²)): kernel.shmget",
+    "source": "performance",
+    "description": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds. Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "file": "kernel/shm.c",
+        "symbol": "kernel.shmget",
+        "detail": "Loops nest 2 deep, so the body runs about O(n²) in the loop bounds.",
+        "line": 74,
+        "fact_id": "7cf5b4c25aa9df868727e1ffe6acf917"
+      },
+      {
+        "symbol": "kernel.shmget",
+        "detail": "loop_depth=2, loop_count=3, cyclomatic=13",
+        "fact_id": "7cf5b4c25aa9df868727e1ffe6acf917"
       }
     ],
     "suggested_actions": [
@@ -4724,57 +4902,9 @@
     ]
   },
   {
-    "title": "Performance risk (compounded, O(n²)): kernel.acquiresleep",
+    "title": "Additional performance risks: 25 more (see analyze_performance)",
     "source": "performance",
-    "description": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²). Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
-    "confidence": 0.55,
-    "evidence": [
-      {
-        "file": "kernel/sleeplock.c",
-        "symbol": "kernel.acquiresleep",
-        "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²).",
-        "line": 21,
-        "fact_id": "bd0531783550e7fcece5172985ce124d"
-      },
-      {
-        "symbol": "kernel.acquiresleep",
-        "detail": "kernel.acquire (loop_depth=1)",
-        "fact_id": "bd0531783550e7fcece5172985ce124d"
-      }
-    ],
-    "suggested_actions": [
-      "Confirm the hot path with a profiler or benchmark before optimizing",
-      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
-    ]
-  },
-  {
-    "title": "Performance risk (compounded, O(n²)): kernel.alloc3_desc",
-    "source": "performance",
-    "description": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²). Big-O is a deterministic estimate of structural worst case from parser facts, not a proof — treat as a lead to verify.",
-    "confidence": 0.55,
-    "evidence": [
-      {
-        "file": "kernel/virtio_disk.c",
-        "symbol": "kernel.alloc3_desc",
-        "detail": "Loops here call other looping functions; worst-case nesting compounds across the call graph to about O(n²).",
-        "line": 201,
-        "fact_id": "52f7419f4879756c0382595c0371a36a"
-      },
-      {
-        "symbol": "kernel.alloc3_desc",
-        "detail": "kernel.alloc_desc (loop_depth=1)",
-        "fact_id": "52f7419f4879756c0382595c0371a36a"
-      }
-    ],
-    "suggested_actions": [
-      "Confirm the hot path with a profiler or benchmark before optimizing",
-      "Batch or hoist per-iteration I/O out of loops; add memoization or an iterative rewrite for recursion"
-    ]
-  },
-  {
-    "title": "Additional performance risks: 20 more (see analyze_performance)",
-    "source": "performance",
-    "description": "20 further findings at medium severity or above are not listed individually. They are ranked below those above, not dismissed: call analyze_performance for the full set, with min_severity and package/repo filters.",
+    "description": "25 further findings at medium severity or above are not listed individually. They are ranked below those above, not dismissed: call analyze_performance for the full set, with min_severity and package/repo filters.",
     "confidence": 0.5,
     "evidence": null,
     "suggested_actions": [
